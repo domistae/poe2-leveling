@@ -143,7 +143,7 @@ a { color: inherit; }
     background: var(--accent); color: var(--accent-ink); border: 1px solid var(--accent);
     transition: filter .15s;
 }
-.hero-card:hover .hero-cta, .league-banner:hover .hero-cta { filter: brightness(1.15); }
+.hero-card:hover .hero-cta, .league-banner-link:hover .hero-cta { filter: brightness(1.15); }
 .hero-cta-arrow { font-weight: 700; }
 
 /* ─── LEAGUE BANNER: full width under the hero, dark in both themes ───
@@ -151,8 +151,14 @@ a { color: inherit; }
 .league-banner {
     --accent: #8c3f4a; --accent-title: #d79aa3; --accent-ink: #ffffff;
     position: relative; display: block; overflow: hidden;
-    background: #0d0d0e; color: #ece6df; text-decoration: none;
+    background: #0d0d0e; color: #ece6df;
     border-bottom: 1px solid var(--border-subtle);
+}
+/* Only the text block is the link (like the hero cards), so the rest of the
+   banner can be touched and scrolled without opening the League page. */
+.league-banner-link {
+    display: flex; flex-direction: column; gap: 0.45rem; align-self: flex-start;
+    color: inherit; text-decoration: none;
 }
 .league-banner-art {
     position: absolute; inset: 0;
@@ -166,7 +172,7 @@ a { color: inherit; }
     filter: saturate(.45);
     transition: transform .4s, filter .4s;
 }
-.league-banner:hover .league-banner-art { transform: scale(1.04); filter: saturate(.6) brightness(1.08); }
+.league-banner:has(.league-banner-link:hover) .league-banner-art { transform: scale(1.04); filter: saturate(.6) brightness(1.08); }
 .league-banner-inner {
     position: relative; max-width: 1200px; margin: 0 auto; min-height: 168px;
     padding: 1.35rem 1.25rem; display: flex; flex-direction: column; justify-content: center; gap: 0.45rem;
@@ -351,17 +357,19 @@ a { color: inherit; }
     </section>
 
     <!-- ╔══ LEAGUE BANNER · seasonal: update the text (and picture) each league ══ ╗ -->
-    <a href="poe2_league_guide.html" class="league-banner">
+    <section class="league-banner" aria-label="Current league">
         <span class="league-banner-art" aria-hidden="true"></span>
-        <span class="league-banner-inner">
-            <span class="league-banner-eyebrow">New league · Path of Exile 2 1.0 · from 11 December</span>
-            <span class="league-banner-title">CONQUERORS OF WRAECLAST</span>
-            <span class="league-banner-desc">
-                Recruit an army, build a castle and lay siege to rival strongholds: the 1.0 launch league in one place.
-            </span>
-            <span class="hero-cta">LEAGUE GUIDE <span class="hero-cta-arrow">›</span></span>
-        </span>
-    </a>
+        <div class="league-banner-inner">
+            <a href="poe2_league_guide.html" class="league-banner-link">
+                <span class="league-banner-eyebrow">New league · Path of Exile 2 1.0 · from 11 December</span>
+                <span class="league-banner-title">CONQUERORS OF WRAECLAST</span>
+                <span class="league-banner-desc">
+                    Recruit an army, build a castle and lay siege to rival strongholds: the 1.0 launch league in one place.
+                </span>
+                <span class="hero-cta">LEAGUE GUIDE <span class="hero-cta-arrow">›</span></span>
+            </a>
+        </div>
+    </section>
 
     <main class="codex-page">
         <div class="home-cols">
