@@ -14,7 +14,7 @@ poe2-leveling/
 ├── poe2_act4_guide.html        # Act IV
 ├── poe2_interludes_guide.html  # Interludes (5.1–5.3)
 ├── poe2_endgame_guide.html     # Endgame / Atlas
-├── poe2_league_guide.html      # League guide: the current league mechanic (seasonal, draft)
+├── poe2_league_guide.html      # League guide: the current league (seasonal, draft) + previous-leagues archive
 ├── poe2_crafting_codex.html    # Crafting Codex
 ├── assets/
 │   ├── base.css                # Shared theme tokens, resets, theme toggle, text-size control
@@ -27,9 +27,10 @@ poe2-leveling/
 │   ├── progress.js             # Step tracking, zone rail, view filters, reset
 │   └── fonts/                  # Self-hosted fonts: fonts.css, woff2 files, OFL licences
 ├── img/
-│   ├── card-leveling.webp      # Landing hero, left half
-│   ├── card-endgame.webp       # Landing hero, right half
+│   ├── card-leveling.webp      # Landing hero, left half + leveling hub backdrop
+│   ├── card-endgame.webp       # Landing hero, right half + endgame guide backdrop
 │   ├── card-league.webp        # Landing league banner (seasonal)
+│   ├── league-<key>.webp       # Previous-league banners on the league page
 │   └── card-*.jpg              # Older card art, kept but unused
 ├── og-image.png                # Social preview image
 ├── robots.txt
@@ -44,7 +45,7 @@ poe2-leveling/
 - **No inline scripts or handlers.** Every page has a Content-Security-Policy `<meta>` that forbids them; put behaviour in `assets/*.js` and bind with `addEventListener`.
 - **No tracking without consent.** Google Analytics is loaded only by `assets/analytics.js` after the visitor clicks Allow; never add the gtag `<script>` to a page directly. Fonts are self-hosted in `assets/fonts/` (never link Google Fonts: it shares visitor IPs). Any new third-party script or cookie needs the same treatment and a line in the privacy paragraph (`index.html#privacy`).
 - **Font sizes in `rem`, never `px`,** so the A−/A+ text-size control scales all text.
-- Act pages configure progress on `<body data-progress-key="…" data-reset-label="…">`; step ids (`data-step`) and storage keys must not change, or saved progress is lost.
+- Act pages configure progress on `<body data-progress-key="…" data-reset-label="…">`; step ids (`data-step`: numbers for route steps, `<league key>-<n>` for league steps) and storage keys must not change, or saved progress is lost.
 
 ## Checks (GitHub Actions)
 
@@ -80,8 +81,12 @@ npm install --no-save --no-package-lock stylelint@16.26.1 postcss-html@1.8.1 && 
 League content is kept apart so a new season is a short, predictable edit:
 
 0. **`poe2_league_guide.html`** — the page about the current league; rewrite it for the new league. Also the **league banner** on `index.html` (text + picture `img/card-league.webp`).
-1. **`assets/league.js`** — the leagues that league-only notes belong to. Add the new league `{ key: { name } }`; delete an ended one and all its notes disappear from every act page (the League notes button hides itself when a page has none left).
-2. **League notes in the act pages** — `<div class="note league" data-league="<key>">text</div>` (no label in the HTML; it is generated as "<name> only"). A league-only step can carry `class="step league" data-league="<key>"`. Delete retired notes from the HTML when convenient.
+   - **Archive the league that ended**: add it on top of the "Previous leagues" list at the foot of the page, as one `<details class="season" id="<key>">` summarising what the site said about it, with a "What went core" line. Then take its league-only content off every other page (league notes, sections, names in titles and meta tags); what went core stays.
+1. **`assets/league.js`** — the leagues that league-only content belongs to (copy-paste templates are in its header). Add the new league `{ key: { name, short } }`; delete an ended one and all its notes and steps disappear from every act page (the League button hides itself when a page has none left).
+2. **League content in the act pages**, placed in the zone where it happens:
+   - Note: `<div class="note league" data-league="<key>">text</div>` — no label in the HTML; it is generated as "<name> only".
+   - Step: `class="step league" data-league="<key>" data-step="<key>-<n>"` — the step id is `<key>-1`, `<key>-2`, … (never a plain number, so it can't clash with route steps; lowercase letters, digits and `-` only, or saved ticks are dropped); the "<short>" tag is generated. League steps are burgundy, count toward progress only while the League view is on, and hide with it.
+   - Delete retired notes and steps from the HTML when convenient.
 3. **Colours** — the `--a-league-*` tokens at the top of `assets/act.css` (burgundy). Cue boxes use `--a-cue-*` (sage).
 4. **Patch / league names in prose and SEO tags** — find them with `grep -rn "0\.5\.5\|Forbidden Rites\|Runes of Aldur" *.html`: page titles and meta/og/twitter descriptions, the landing tagline, "Last updated" line, league badge and "Which league" block (`index.html`), the hub version line and its plum league block (`poe2_leveling_guide.html`, marked by a comment), the act headers' `.act-meta`, and league sections of the endgame and crafting pages.
 5. **Patch-change notes** — `<div class="note change"><span class="label">0.5.5 …</span>` in the act pages describe what changed this patch; review or remove them each patch.

@@ -222,6 +222,18 @@ html:has(body.act-page) { scroll-padding-top: 56px; background: var(--bg-base); 
 .cue-mark[aria-pressed="false"] { color: var(--a-muted); }
 .cue-mark:focus-visible { outline: 1px solid var(--a-cue-text); outline-offset: 1px; }
 
+/* "Close all" at the end of each zone band ticks (or, once closed, reopens)
+   every step in the zone; built by progress.js */
+.act-page .zone-close {
+    flex: none; margin: -3px -4px -3px 2px; padding: 2px 7px; cursor: pointer;
+    font-family: inherit; font-size: 0.65625rem; font-weight: 700; letter-spacing: 0.06em;
+    text-transform: uppercase; font-variation-settings: 'wdth' 100; line-height: 1.5;
+    background: transparent; color: var(--a-gold); border: 1px solid var(--a-border2); border-radius: 0;
+}
+.act-page .zone-close:hover { border-color: var(--a-gold); color: var(--a-gold-strong); }
+.act-page .zone-close[aria-pressed="true"] { color: var(--a-muted); }
+.act-page .zone-close:focus-visible { outline: 1px solid var(--a-gold); outline-offset: 1px; }
+
 /* ─── Route notes (league / patch change / visual cue) ───────── */
 .act-page .note {
     margin: 0 0 1px; padding: 7px 12px 7px 40px; border: 0; border-radius: 0;
@@ -258,6 +270,22 @@ body.act-page .note.note-orphan,
 body.act-page:not(.league-notes) .note.league,
 body.act-page:not(.league-notes) .step.league,
 body.act-page:not(.cue-notes) .note.cue { display: none; }
+
+/* League steps: things to do only in the current league, set apart from the
+   route by the league burgundy and a "<league> " tag that progress.js puts in
+   front of the text (from assets/league.js). The League button hides them. */
+.act-page .step.league { background: var(--a-league-bg); box-shadow: inset 2px 0 0 var(--a-league-on); }
+.act-page .step.league.completed { background: var(--a-surface-done); }
+.act-page .step.league .checkbox { border-color: var(--a-league-text); }
+/* keep the league look on hover (the plain .step:hover rules come later) */
+.act-page .step.league:not(.completed):hover { background: var(--a-league-bg); }
+.act-page .step.league:not(.completed):hover .checkbox { border-color: var(--a-league-text); }
+.act-page .step.league.completed .checkbox { background: var(--a-league-on); border-color: var(--a-league-on); }
+/* inline-block keeps the tag out of a done step's line-through */
+.act-page .league-tag {
+    display: inline-block; margin-right: 8px; font-size: 0.65625rem; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; color: var(--a-league-text);
+}
 
 /* "Act I Complete" → the quiet end line */
 .act-page .note.success {
@@ -428,3 +456,83 @@ body.act-page .step .reward-tag.craft, body.act-page .step .reward-tag.quest, bo
 @media (max-width: 700px) { .article { padding: 14px 16px 40px; } }
 .article h2 .h2-note { margin-left: 8px; font-family: var(--font-mono); font-size: 0.6875rem; font-weight: 400; color: var(--a-muted); font-variation-settings: normal; }
 .article code { font-family: var(--font-mono); font-size: 0.75rem; }
+
+/* ─── Previous leagues (league page) ───────────────────────────
+   Set off from the current league by a wide gap and a diamond rule, then one
+   banner per ended league, newest first: dark in both themes like the landing
+   page's league banner, art on the right, and the league's own colour on its
+   name. A banner opens its <details> body below it. */
+.archive { margin: 64px 0 10px; }
+.archive-rule { display: flex; align-items: center; gap: 12px; margin: 0 0 26px; }
+.archive-rule::before, .archive-rule::after { content: ''; flex: 1; height: 1px; }
+.archive-rule::before { background: linear-gradient(90deg, transparent, var(--a-border2)); }
+.archive-rule::after { background: linear-gradient(90deg, var(--a-border2), transparent); }
+.archive-rule > span { width: 7px; height: 7px; border: 1px solid var(--a-border2); transform: rotate(45deg); }
+.archive h2 { margin-top: 0; box-shadow: inset 2px 0 0 var(--a-border2); }
+
+.seasons { display: flex; flex-direction: column; gap: 10px; margin: 0 0 10px; }
+/* each league sets its colours and picture (img/league-<key>.webp); without
+   the picture the tint alone carries the banner */
+.season {
+    --season-accent: #d79aa3; --season-tint: #160f12; --season-pic: none;
+    --season-shade: linear-gradient(90deg, rgba(13,13,14,.92) 0%, rgba(13,13,14,.6) 42%, rgba(13,13,14,.08) 78%, rgba(13,13,14,0) 100%);
+}
+#forbidden-rites {
+    --season-accent: #c7a6ef;
+    --season-tint: radial-gradient(ellipse at 85% 45%, #4b2a70 0%, #21132f 45%, #0f0a14 100%);
+    --season-pic: url('../img/league-forbidden-rites.webp') right 60px center / auto 118% no-repeat;
+}
+#runes-of-aldur {
+    --season-accent: #e8b878;
+    --season-tint: radial-gradient(ellipse at 80% 45%, #6b4419 0%, #2a1a0d 45%, #120d08 100%);
+    --season-pic: url('../img/league-runes-of-aldur.webp') right center / auto 100% no-repeat;
+}
+.season > summary {
+    position: relative; display: block; overflow: hidden; cursor: pointer; list-style: none;
+    background: #0d0d0e; color: #ece6df;
+}
+.season > summary::-webkit-details-marker { display: none; }
+.season-art {
+    position: absolute; inset: 0;
+    background: var(--season-shade), var(--season-pic), var(--season-tint);
+    transition: transform .4s, filter .4s;
+}
+.season > summary:hover .season-art { transform: scale(1.03); filter: brightness(1.15); }
+.season-text {
+    position: relative; display: flex; flex-direction: column; justify-content: center; gap: 5px;
+    min-height: 124px; padding: 18px 72px 18px 22px;
+}
+.season-meta { font-family: var(--font-mono); font-size: 0.6875rem; color: #bfb2a5; }
+.season-name {
+    font-family: var(--font-display); font-variation-settings: 'wdth' 125; font-weight: 900;
+    font-size: 1.875rem; line-height: 0.95; letter-spacing: -0.01em; color: var(--season-accent);
+}
+.season-when { font-size: 0.8125rem; color: #ece6df; }
+/* open / close: a ring on the right of the banner */
+.season > summary::after {
+    content: '+'; position: absolute; right: 20px; top: 50%; width: 32px; height: 32px; margin-top: -16px;
+    display: grid; place-items: center; border-radius: 50%;
+    border: 1px solid rgba(236,230,223,.35); background: rgba(13,13,14,.5);
+    font-family: var(--font-mono); font-size: 1rem; color: #ece6df;
+}
+.season[open] > summary::after { content: '−'; border-color: var(--season-accent); color: var(--season-accent); }
+.season[open] > summary { box-shadow: inset 0 -2px 0 var(--season-accent); }
+.season > summary:focus-visible { outline: 2px solid var(--season-accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .season-art { transition: none; } .season > summary:hover .season-art { transform: none; } }
+@media (max-width: 700px) {
+    .season { --season-shade: linear-gradient(180deg, rgba(13,13,14,.55) 0%, rgba(13,13,14,.78) 100%); }
+    .season-text { min-height: 104px; padding: 16px 60px 16px 16px; }
+    .season-name { font-size: 1.5rem; }
+    .season > summary::after { right: 14px; }
+}
+
+.season-body { padding: 14px 0 6px; }
+.season-body > p { margin: 0 0 10px; font-size: 0.875rem; line-height: 1.6; color: var(--a-body); }
+.season-body .article-card { box-shadow: inset 2px 0 0 var(--a-border2); }
+.season-body .article-card h3 { color: var(--a-muted); }
+/* what still applies after the league: the one thing to read even when skimming */
+.season-body > .season-core {
+    margin: 0; padding: 8px 12px; font-size: 0.8125rem;
+    background: var(--a-surface); box-shadow: inset 2px 0 0 var(--a-gold-strong);
+}
+.season-core strong:first-child { color: var(--a-gold-strong); }

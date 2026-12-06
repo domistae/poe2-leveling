@@ -9,9 +9,10 @@
  *   - the zone rail (one link per zone, repeat visits folded in)
  *   - per-zone counts in each zone band
  *   - step detail lines (tips / warnings under a step, opened with +)
- *   - league note labels, from assets/league.js
- * View filters (Hide done, Alt run, League notes, Cues) only hide rows; they are
- * shared across the act pages under poe2-view-filters.
+ *   - league note labels and league step tags, from assets/league.js
+ * View filters (Hide done, Alt run, League, Cues) only hide rows; they are
+ * shared across the act pages under poe2-view-filters. A hidden league step
+ * also leaves the progress count.
  */
 (function () {
     'use strict';
@@ -20,11 +21,13 @@
     var STORAGE_KEY = body.getAttribute('data-progress-key');
     var RESET_LABEL = body.getAttribute('data-reset-label') || 'this page';
     var VIEW_KEY = 'poe2-view-filters';
-    var STEP_ID = /^\d{1,4}$/;
+    // Route steps use numbers; league steps use "<league key>-<n>" so they never
+    // clash with route steps and their progress drops away with the league.
+    var STEP_ID = /^[a-z0-9-]{1,40}$/;
     var VIEWS = { 'hide-completed': false, 'alt-leveling': false, 'league-notes': true, 'cue-notes': true };
 
     var steps = [];        // every .step on the page
-    var zones = [];        // { header, steps, count }
+    var zones = [];        // { header, steps, count, close }
     var notes = [];        // { el, owner } for notes in the route (not folded into a step)
     var railEntries = [];  // { link, zones }
 
@@ -39,15 +42,18 @@
     /* ── Step state ───────────────────────────────────────────────── */
     function isDone(step) { return step.classList.contains('completed'); }
     function isOptional(step) { return !!step.querySelector('.skip'); }
-    function anyFilter() { return VIEWS['hide-completed'] || VIEWS['alt-leveling']; }
+    function isLeagueHidden(step) { return !VIEWS['league-notes'] && step.classList.contains('league'); }
+    function anyFilter() { return VIEWS['hide-completed'] || VIEWS['alt-leveling'] || !VIEWS['league-notes']; }
 
-    // Does this step count toward progress? Alt run counts only required steps.
-    function counts(step) { return !(VIEWS['alt-leveling'] && isOptional(step)); }
+    // Does this step count toward progress? Alt run counts only required steps,
+    // and a league step counts only while league content is shown.
+    function counts(step) { return !(VIEWS['alt-leveling'] && isOptional(step)) && !isLeagueHidden(step); }
 
     // Is this step hidden by the filters that are on?
     function isFiltered(step) {
         return (VIEWS['alt-leveling'] && isOptional(step)) ||
-               (VIEWS['hide-completed'] && isDone(step));
+               (VIEWS['hide-completed'] && isDone(step)) ||
+               isLeagueHidden(step);
     }
 
     function setDone(step, done) {
@@ -100,7 +106,22 @@
             var counted = z.steps.filter(counts);
             z.count.textContent = counted.length ? counted.filter(isDone).length + '/' + counted.length : '';
             z.header.classList.toggle('zone-empty', anyFilter() && isZoneFiltered(z));
+            if (z.close) {
+                // nothing to tick while every step in the zone is a hidden league step
+                z.close.hidden = counted.length === 0;
+                var closed = isZoneClosed(z);
+                z.close.textContent = closed ? 'Reopen' : 'Close all';
+                z.close.setAttribute('aria-pressed', closed ? 'true' : 'false');
+                z.close.title = closed ? 'Untick every step in this zone' : 'Tick every step in this zone';
+            }
         });
+    }
+
+    // A zone is closed once every step that counts is ticked (Alt run leaves
+    // optional steps out, as the progress count does).
+    function isZoneClosed(z) {
+        var counted = z.steps.filter(counts);
+        return counted.length > 0 && counted.every(isDone);
     }
 
     function isZoneFiltered(z) {
@@ -177,8 +198,9 @@
     }
 
     // League-only notes and steps carry data-league="<key>"; assets/league.js
-    // names the leagues. A note gets its "<name> only" label from there, and
-    // anything from a league no longer listed is dropped.
+    // names the leagues. A note gets its "<name> only" label from there, a step
+    // a short tag in front of its text, and anything from a league no longer
+    // listed is dropped.
     function initLeagues() {
         var leagues = window.POE2_LEAGUES || {};
         document.querySelectorAll('[data-league]').forEach(function (n) {
@@ -189,6 +211,8 @@
                 return;
             }
             if (n.classList.contains('note')) n.insertBefore(el('span', 'label', league.name + ' only'), n.firstChild);
+            var content = n.classList.contains('step') && n.querySelector('.step-content');
+            if (content) content.insertBefore(el('span', 'league-tag', league.short || league.name), content.firstChild);
         });
         steps = steps.filter(function (s) { return s.isConnected; });
         if (!document.querySelector('[data-league]')) {
@@ -248,9 +272,16 @@
             if (!zh.id) zh.id = 'zone-' + (i + 1);
             var count = el('span', 'zone-count');
             zh.insertBefore(count, zh.querySelector('.lvl, .frag, .map'));
-            var zone = { header: zh, steps: [], count: count };
+            var zone = { header: zh, steps: [], count: count, close: null };
             for (var s = zh.nextElementSibling; s && !s.classList.contains('zone-header'); s = s.nextElementSibling) {
-                if (s.classList.contains('step')) zone.steps.push(s);
+                if (s.classList.contains('step') && s.hasAttribute('data-step')) zone.steps.push(s);
+            }
+            // "Close all" ticks the whole zone at once; pressed again it reopens it.
+            if (zone.steps.length) {
+                zone.close = el('button', 'zone-close');
+                zone.close.type = 'button';
+                zone.close.addEventListener('click', function () { toggleZone(zone); });
+                zh.appendChild(zone.close);
             }
             zones.push(zone);
         });
@@ -295,6 +326,13 @@
     /* ── Interaction ──────────────────────────────────────────────── */
     function toggleStep(step) {
         setDone(step, !isDone(step));
+        saveProgress();
+        render();
+    }
+
+    function toggleZone(z) {
+        var done = !isZoneClosed(z);
+        z.steps.filter(counts).forEach(function (step) { setDone(step, done); });
         saveProgress();
         render();
     }

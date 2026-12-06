@@ -386,24 +386,8 @@ body.alt-leveling .step:has(.skip) { display: none; }
 .note a:hover { color: var(--gold-deep); border-bottom-color: var(--gold-deep); }
 [data-theme="dark"] .note a:hover { color: var(--gold-bright); border-bottom-color: var(--gold-bright); }
 
-/* ── Runes of Aldur league-only content ───────────────────────
-   That league still runs, so this is kept rather than deleted — but it is
-   NOT part of the current Forbidden Rites campaign. Dashed + muted so it
-   visibly recedes from the live step flow. */
-.note.league {
-    background: var(--bg-surface);
-    border-left: 2px dashed var(--text-muted);
-    color: var(--text-muted); font-style: normal;
-}
-.note.league .label { color: var(--text-muted); }
-.note.league strong { color: var(--text-body); font-weight: 600; }
-.note.league .loc, .note.league .npc { color: var(--text-muted); }
-/* Keep league-note links readable without pulling the eye back to league content */
-.note.league a { color: var(--text-body); border-bottom-color: var(--text-muted); }
-.note.league a:hover { color: var(--text-primary); border-bottom-color: var(--text-primary); }
-
-.step.league { opacity: 0.72; }
-.step.league .step-content { color: var(--text-muted); }
+/* League notes and steps (.note.league, .step.league) only appear on the act
+   pages and are styled in assets/act.css, in the burgundy --a-league-* tokens. */
 
 /* Footer nav */
 .footer-nav {

@@ -17,7 +17,7 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>PoE2 Guide 0.5.5 — Campaign Leveling &amp; Endgame</title>
-    <meta name="description" content="PoE2 Patch 0.5.5 (Forbidden Rites): free Path of Exile 2 guide | PoE 2 campaign leveling and Endgame Atlas. By a player for the community.">
+    <meta name="description" content="PoE2 Patch 0.5.5: free Path of Exile 2 guide | PoE 2 campaign leveling and Endgame Atlas. By a player for the community.">
     <meta name="author" content="domistae">
     <meta name="theme-color" content="#181410">
     <link rel="canonical" href="https://domistae.github.io/poe2-leveling/">
@@ -25,16 +25,16 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="PoE2 Leveling Guide">
     <meta property="og:title" content="PoE2 Guide 0.5.5 — Campaign Leveling & Endgame">
-    <meta property="og:description" content="PoE2 Patch 0.5.5 (Forbidden Rites): a free interactive Path of Exile 2 guide covering campaign leveling with progress tracking and Endgame Atlas progression. Made by a player, for the community.">
+    <meta property="og:description" content="PoE2 Patch 0.5.5: a free interactive Path of Exile 2 guide covering campaign leveling with progress tracking and Endgame Atlas progression. Made by a player, for the community.">
     <meta property="og:url" content="https://domistae.github.io/poe2-leveling/">
     <meta property="og:image" content="https://domistae.github.io/poe2-leveling/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Path of Exile 2 Leveling Guide — Interactive checklist for Patch 0.5.5 Forbidden Rites">
+    <meta property="og:image:alt" content="Path of Exile 2 Leveling Guide — Interactive checklist for Patch 0.5.5">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="PoE2 Guide 0.5.5 — Campaign Leveling & Endgame">
-    <meta name="twitter:description" content="PoE2 Patch 0.5.5 (Forbidden Rites): a free interactive Path of Exile 2 guide covering campaign leveling with progress tracking and Endgame Atlas progression. Made by a player, for the community.">
+    <meta name="twitter:description" content="PoE2 Patch 0.5.5: a free interactive Path of Exile 2 guide covering campaign leveling with progress tracking and Endgame Atlas progression. Made by a player, for the community.">
     <meta name="twitter:image" content="https://domistae.github.io/poe2-leveling/og-image.png">
 
     <meta name="google-site-verification" content="97--Tcu6ftMsekIsByOualijpqUhXa_pOvMME-dgzXM">
@@ -87,12 +87,12 @@ a { color: inherit; }
 .hero-art span::before {
     content: ''; position: absolute; inset: 0;
     background: var(--art) var(--art-pos) / cover no-repeat;
-    filter: saturate(.7) brightness(.8); transition: transform .4s, filter .4s;
+    filter: saturate(.5) brightness(.68); transition: transform .4s, filter .4s;
 }
 .hero-art .left  { --art: url('img/card-leveling.webp'); --art-pos: 42% center; }
 .hero-art .right { --art: url('img/card-endgame.webp');  --art-pos: center; }
 .hero:has(.hero-card--leveling:hover) .hero-art .left::before,
-.hero:has(.hero-card--endgame:hover) .hero-art .right::before { transform: scale(1.04); filter: saturate(.75) brightness(.92); }
+.hero:has(.hero-card--endgame:hover) .hero-art .right::before { transform: scale(1.04); filter: saturate(.6) brightness(.8); }
 .hero::after {
     content: ''; position: absolute; inset: 0; pointer-events: none;
     background: linear-gradient(180deg, rgba(13,13,14,.5) 0%, rgba(13,13,14,.3) 45%, rgba(13,13,14,.85) 100%);
@@ -156,14 +156,17 @@ a { color: inherit; }
 }
 .league-banner-art {
     position: absolute; inset: 0;
-    /* picture: img/card-league.webp (seasonal), darkened on the left behind the text */
+    /* picture: img/card-league.webp (seasonal), darkened on the left behind the
+       text, then hazed and desaturated so it stays calm next to the hero */
     background:
+        linear-gradient(rgba(13,13,14,.42), rgba(13,13,14,.42)),
         linear-gradient(90deg, rgba(13,13,14,.88) 0%, rgba(13,13,14,.62) 38%, rgba(13,13,14,.12) 70%, rgba(13,13,14,0) 100%),
-        url('img/card-league.webp') center 30% / cover no-repeat,
+        url('img/card-league.webp') 70% 45% / cover no-repeat,
         #160f12;
+    filter: saturate(.45);
     transition: transform .4s, filter .4s;
 }
-.league-banner:hover .league-banner-art { transform: scale(1.04); filter: brightness(1.15); }
+.league-banner:hover .league-banner-art { transform: scale(1.04); filter: saturate(.6) brightness(1.08); }
 .league-banner-inner {
     position: relative; max-width: 1200px; margin: 0 auto; min-height: 168px;
     padding: 1.35rem 1.25rem; display: flex; flex-direction: column; justify-content: center; gap: 0.45rem;
@@ -280,8 +283,8 @@ a { color: inherit; }
     /* text spans the whole width here, so darken the picture evenly */
     .league-banner-art {
         background:
-            linear-gradient(180deg, rgba(13,13,14,.6) 0%, rgba(13,13,14,.74) 100%),
-            url('img/card-league.webp') 60% 30% / cover no-repeat,
+            linear-gradient(180deg, rgba(13,13,14,.66) 0%, rgba(13,13,14,.8) 100%),
+            url('img/card-league.webp') 75% 45% / cover no-repeat,
             #160f12;
     }
     .codex-page { padding: 1.25rem 1rem 1rem; }
@@ -315,7 +318,7 @@ a { color: inherit; }
         <header class="codex-header">
             <div class="codex-eyebrow">A&nbsp;&nbsp;COMPREHENSIVE&nbsp;&nbsp;GUIDE&nbsp;&nbsp;TO</div>
             <h1 class="codex-title-line"><span class="codex-wordmark">PATH OF EXILE 2</span> <span class="codex-title">CODEX</span></h1>
-            <p class="codex-tagline">Patch 0.5.5 · Forbidden Rites</p>
+            <p class="codex-tagline">Patch 0.5.5</p>
         </header>
     </section>
 
@@ -337,14 +340,14 @@ a { color: inherit; }
                     <h2 class="hero-card-title">ENDGAME</h2>
                     <p class="hero-card-desc">
                         5 new endgame storylines (Origins of Divinity, Delirium, Breach, Ritual,
-                        Masters of the Atlas) + 2 core revamps (Abyss, Fate of the Vaal) +
-                        the new league The Runes of Aldur, and pinnacle bosses.
+                        Masters of the Atlas) + 2 core revamps (Abyss, Fate of the Vaal),
+                        Expedition's ocean exploration, and pinnacle bosses.
                     </p>
                     <span class="hero-cta">EXPLORE ENDGAME <span class="hero-cta-arrow">›</span></span>
                 </a>
             </div>
         </div>
-        <div class="codex-updated">Last updated: 7 Sep 2026 · Patch 0.5.5 · Forbidden Rites · event league, runs until 1.0</div>
+        <div class="codex-updated">Last updated: 6 Dec 2026 · Patch 0.5.5</div>
     </section>
 
     <!-- ╔══ LEAGUE BANNER · seasonal: update the text (and picture) each league ══ ╗ -->
@@ -365,13 +368,18 @@ a { color: inherit; }
         <!-- Reusable changelog. Add new <li class="whats-new-item"> entries on top. -->
         <aside class="whats-new" aria-label="What's new on this site">
             <div class="whats-new-header">
-                <span class="whats-new-label">✦ What's New · 7 Sep 2026 · Patch 0.5.5</span>
+                <span class="whats-new-label">✦ What's New · 6 Dec 2026 · Patch 0.5.5</span>
                 <span class="whats-new-badge">New</span>
             </div>
             <ul class="whats-new-list">
                 <li class="whats-new-item">
+                    <strong>League</strong> — league notes have left the guides. What the site said about
+                    <strong>Forbidden Rites</strong> and <strong>Runes of Aldur</strong> now sits in one place:
+                    <a href="poe2_league_guide.html#previous-leagues">previous leagues →</a>
+                </li>
+                <li class="whats-new-item">
                     <strong>Leveling</strong> — all acts and the Interludes updated for <strong>0.5.5</strong>:
-                    Forbidden Rites Rituals, the Runes of Aldur content that went core, and navigation cues moved
+                    the Kalguuran content that went core, and navigation cues moved
                     into the zone where each one starts — <a href="poe2_leveling_guide.html">leveling hub →</a>.
                     Some <strong>progress resets</strong> may be needed as steps are re-sorted; I'll keep them to a minimum.
                 </li>
@@ -392,24 +400,22 @@ a { color: inherit; }
         <aside class="league-scope" aria-label="Which league this guide covers">
             <div class="league-scope-header">
                 <span class="league-scope-label">Which League This Guide Covers</span>
-                <span class="league-scope-badge">0.5.5 · Forbidden Rites</span>
+                <span class="league-scope-badge">Patch 0.5.5</span>
             </div>
             <p>
-                This site always tracks the <strong>most recent live league</strong> — currently
-                <em>0.5.5 Forbidden Rites</em>. Everything here is written for that league's rules,
-                pathing, and rewards. It is <strong>not tailored to Standard</strong>, and league-specific
-                mechanics will not exist on a Standard character.
+                The guides follow the <strong>current patch</strong> — <em>0.5.5</em> — and its core rules,
+                pathing and rewards, not any one league's mechanic. They are <strong>not tailored to Standard</strong>.
             </p>
             <p>
-                Forbidden Rites is an <strong>event league</strong> with its own economy and ladder, running
-                until the 1.0 release. The previous league, <strong>Runes of Aldur</strong>, continues to run
-                alongside it — and much of its content (Farrow, the Verisium Anvil, Expedition encounters)
-                went <strong>core in 0.5.5</strong>, so that part now applies everywhere, Standard included.
+                League mechanics live on the <a href="poe2_league_guide.html">League page</a>: the 1.0 launch league
+                <strong>Conquerors of Wraeclast</strong> (from 11 December), and every earlier league, starting with
+                Forbidden Rites and Runes of Aldur, under <a href="poe2_league_guide.html#previous-leagues">previous leagues</a>.
+                What a league left behind as core content stays in the guides.
             </p>
             <p style="border-top: 1px solid var(--border-subtle); padding-top: 0.5rem; margin-top: 0.6rem;">
                 <strong>Reconciliation in progress.</strong> The 0.5.5 patch notes have landed and the guides are
-                being updated against them — Forbidden Rites Ritual encounters, the Trial of Chaos rework, and the
-                Runes of Aldur content that went core. Pages not yet fully reconciled still describe 0.5 rules.
+                being updated against them — the Trial of Chaos rework and the Kalguuran content
+                (Farrow, the Verisium Anvil, Expedition) that went core. Pages not yet fully reconciled still describe 0.5 rules.
                 Cross-check the official patch notes before anything expensive.
             </p>
         </aside>

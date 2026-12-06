@@ -172,11 +172,11 @@ body[class*="backdrop-"]::before {
     content: ''; position: fixed; right: 0; bottom: 0; z-index: -1; pointer-events: none;
     width: 60vw; height: 65vh;
     background: no-repeat 40% 40% / cover;
-    -webkit-mask-image: radial-gradient(ellipse 100% 100% at 100% 100%, #000 25%, transparent 75%);
-            mask-image: radial-gradient(ellipse 100% 100% at 100% 100%, #000 25%, transparent 75%);
-    opacity: .6; filter: saturate(.85);
+    -webkit-mask-image: radial-gradient(ellipse 100% 100% at 100% 100%, #000 35%, transparent 80%);
+            mask-image: radial-gradient(ellipse 100% 100% at 100% 100%, #000 35%, transparent 80%);
+    opacity: .78; filter: saturate(.9);
 }
-[data-theme="dark"] body[class*="backdrop-"]::before { opacity: .45; filter: saturate(.8); }
+[data-theme="dark"] body[class*="backdrop-"]::before { opacity: .62; filter: saturate(.85); }
 body.backdrop-leveling::before { background-image: url('../img/card-leveling.webp'); }
 body.backdrop-endgame::before  { background-image: url('../img/card-endgame.webp'); background-position: center 70%; }
 @media (max-width: 760px) { body[class*="backdrop-"]::before { width: 100vw; height: 50vh; } }
