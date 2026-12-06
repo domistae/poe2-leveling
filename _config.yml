@@ -1,0 +1,11 @@
+# GitHub Pages (Jekyll) settings. The site itself is plain HTML; this file
+# only keeps repository files that are not part of the site off the
+# published site (Jekyll would otherwise render .md files as pages).
+exclude:
+  - docs/
+  - notepad/
+  - CLAUDE.md
+  - README.md
+  - LICENSE
+  - lychee.toml
+  - node_modules/
