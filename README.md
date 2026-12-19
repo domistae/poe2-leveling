@@ -1,13 +1,13 @@
 # PoE2 Guide — Leveling Campaign, Endgame & Crafting
 
-A free, interactive Path of Exile 2 guide covering campaign leveling (Acts I–IV plus Interludes), endgame Atlas progression, and a full crafting codex (currencies, omens, essences, breakpoints, the tag system, recombinators, and more).
+A free, interactive Path of Exile 2 guide covering campaign leveling (Acts I–VI), endgame Atlas progression, and a full crafting codex (currencies, omens, essences, breakpoints, the tag system, recombinators, and more).
 
 **Live site:** [domistae.github.io/poe2-leveling](https://domistae.github.io/poe2-leveling/)
-**Target patch:** PoE2 patch 0.5.5. The guides follow the current patch's core rules, not any one league's mechanic, and are **not tailored to Standard**. League mechanics live on the League page, with past leagues (Forbidden Rites, Runes of Aldur) summarised in an archive at its foot. Content reconciliation to 0.5.5 is in progress; sections still reflecting 0.5 are flagged on the site.
+**Target patch:** PoE2 patch 1.0. The guides follow the current patch's core rules, not any one league's mechanic, and are **not tailored to Standard**. League mechanics live on the League page, with past leagues (Forbidden Rites, Runes of Aldur) summarised in an archive at its foot. All six acts follow 1.0, based on the patch notes and other guides; the endgame guide and crafting codex still have to be checked against it.
 
 ## What's covered
 
-**Campaign Leveling** — Acts I–IV and the three Interludes. All permanent rewards, skill points, Ascendancy trial unlocks, and optimal pathing to minimise backtracking.
+**Campaign Leveling** — Acts I–VI. All permanent rewards, skill points, Ascendancy trial unlocks, and optimal pathing to minimise backtracking.
 
 **Endgame Atlas** — Mapping, the new Atlas Passive Tree, the **5 new endgame storylines** (Origins of Divinity / the Fortress, Delirium / Hare and Raven, Breach / Waking the Dreamer, Ritual / Rite of the Nameless, Masters of the Atlas), **2 core revamps** (Abyss, Fate of the Vaal), Expedition's ocean exploration, and Pinnacle bosses (apex: Arbiter of Divinity), organised by compass heading — with a progression roadmap, a "where to start" guide, and Atlas Master locations marked on the Atlas diagram.
 
@@ -17,7 +17,7 @@ A free, interactive Path of Exile 2 guide covering campaign leveling (Acts I–I
 
 - ✓ **Checkbox Progress Tracking** — Click anywhere on a step row to mark it complete (campaign guides)
 - 💾 **Auto-Save** — Progress saves to browser localStorage
-- 🧭 **Top navigation bar** — Quick jumps between Leveling, Endgame, and Crafting from every page; tabbed act/interlude switcher on the campaign guides
+- 🧭 **Top navigation bar** — Quick jumps between Leveling, Endgame, and Crafting from every page; tabbed act switcher on the campaign guides
 - 🎯 **Permanent Rewards** — All skill points, spirit bonuses, and unlocks highlighted
 - ⚡ **Optimal Pathing** — Efficient waypoint routing
 - 🌓 **Light & Dark Themes** — Respects your OS preference, defaults to dark
@@ -27,12 +27,14 @@ A free, interactive Path of Exile 2 guide covering campaign leveling (Acts I–I
 
 ```
 index.html                   Landing page — Leveling / Endgame / Crafting hub
-poe2_leveling_guide.html     Leveling hub — Acts I–IV + Interludes overview
+poe2_leveling_guide.html     Leveling hub — Acts I–VI overview
 poe2_act1_guide.html         Act I:    Clearfell → Ogham Manor
 poe2_act2_guide.html         Act II:   Vastiri Desert → Dreadnought
 poe2_act3_guide.html         Act III:  Utzaal → Ziggurat
 poe2_act4_guide.html         Act IV:   Keth → Nightmare of the King
-poe2_interludes_guide.html   Acts 5.1–5.3 (post-campaign Interludes)
+poe2_act5_guide.html         Act V:    Oriath Harbour → Lumerius
+poe2_act6_guide.html         Act VI:   The Dreams → The Beast
+poe2_interludes_guide.html   Interludes 5.1–5.3 (removed in 1.0, kept as archive)
 poe2_endgame_guide.html      Endgame / Atlas progression
 poe2_league_guide.html       League guide: the current league + an archive of previous leagues
 poe2_crafting_codex.html     Crafting Codex (currencies, omens, breakpoints, tags, 0.5 additions)

@@ -1,0 +1,230 @@
+<!--
+  PoE2 Leveling Campaign & Endgame Guide — Act VI — All That Remains to the Ziggurat Refuge
+  Copyright (c) 2026 domistae
+  Licensed under the MIT License — see LICENSE for the full text.
+  Source: https://github.com/domistae/poe2-leveling
+  Live site: https://domistae.github.io/poe2-leveling/
+
+  You are free to use, modify, and redistribute this code, including for commercial purposes.
+  You MUST preserve this notice and provide attribution to the original source.
+  See README.md for full attribution requirements.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>PoE 2 Act 6 Walkthrough — The Dreams &amp; The Beast (Patch 1.0)</title>
+    <meta name="description" content="Path of Exile 2 Act 6 walkthrough with progress tracking. The three Dreams, free Unique, Oriana, the Beast, +4 skill points and the endgame unlock. Patch 1.0.">
+    <meta name="author" content="domistae">
+    <meta name="theme-color" content="#181410">
+    <link rel="canonical" href="https://domistae.github.io/poe2-leveling/poe2_act6_guide.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="PoE 2 Leveling Guide">
+    <meta property="og:title" content="PoE 2 Act 6 Walkthrough — The Dreams & The Beast (Patch 1.0)">
+    <meta property="og:description" content="Act 6 routing with progress tracking — the three Dreams, a free Unique, Oriana, the Beast and +4 skill points. Patch 1.0.">
+    <meta property="og:url" content="https://domistae.github.io/poe2-leveling/poe2_act6_guide.html">
+    <meta property="og:image" content="https://domistae.github.io/poe2-leveling/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Path of Exile 2 Act 6 Walkthrough — The Dreams and The Beast (Patch 1.0)">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PoE 2 Act 6 Walkthrough — The Dreams & The Beast (Patch 1.0)">
+    <meta name="twitter:description" content="Act 6 routing with progress tracking — the three Dreams, a free Unique, Oriana, the Beast and +4 skill points. Patch 1.0.">
+    <meta name="twitter:image" content="https://domistae.github.io/poe2-leveling/og-image.png">
+
+    <meta name="google-site-verification" content="97--Tcu6ftMsekIsByOualijpqUhXa_pOvMME-dgzXM">
+    <script src="assets/analytics.js" defer></script>
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <script src="assets/site.js"></script>
+    <link rel="stylesheet" href="assets/base.css">
+    <link rel="stylesheet" href="assets/checklist.css">
+    <link rel="stylesheet" href="assets/skin.css">
+    <link rel="stylesheet" href="assets/act.css">
+</head>
+<body class="act-page" data-progress-key="poe2-act6-v10" data-reset-label="Act VI">
+    <header class="site-head">
+        <div class="site-head-row">
+            <a href="index.html" class="brand">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2 L21 12 L12 22 L3 12 Z"/><path d="M12 7 L16 12 L12 17 L8 12 Z"/></svg>
+                <span>POE2 CODEX</span>
+            </a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="poe2_leveling_guide.html" class="site-nav-link current">Leveling</a>
+                <a href="poe2_endgame_guide.html" class="site-nav-link">Endgame</a>
+                <a href="poe2_league_guide.html" class="site-nav-link">League</a>
+                <a href="https://github.com/domistae/poe2-leveling" class="site-nav-link">GitHub</a>
+                <button type="button" class="theme-toggle" aria-label="Toggle theme">
+                    <span class="icon" id="theme-icon">☾</span>
+                    <span id="theme-label">Night</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="act-strip" aria-label="Acts">
+        <div class="act-strip-row">
+            <div class="act-tabs">
+            <a href="poe2_act1_guide.html" class="act-tab">Act I</a>
+            <a href="poe2_act2_guide.html" class="act-tab">Act II</a>
+            <a href="poe2_act3_guide.html" class="act-tab">Act III</a>
+            <a href="poe2_act4_guide.html" class="act-tab">Act IV</a>
+            <a href="poe2_act5_guide.html" class="act-tab">Act V</a>
+            <a href="poe2_act6_guide.html" class="act-tab current" aria-current="page">Act VI</a>
+            </div>
+            <div class="act-progress" title="Steps done on this page"><span class="act-progress-count" id="actProgressText">0 / 0</span><span class="act-progress-bar" aria-hidden="true"><span id="actProgressBar"></span></span><button type="button" class="act-reset" id="resetProgress" title="Clear progress on this page">Reset</button></div>
+        </div>
+    </nav>
+
+    <div class="act-top">
+        <section class="act-head">
+            <div class="act-title"><span class="act-num">VI</span><h1>The Edge of Oblivion</h1><span class="act-meta">Lvl 61–64 · all classes · 1.0</span></div>
+            <div class="act-filters" role="group" aria-label="Filters">
+                <button type="button" class="view-chip" data-view="hide-completed" aria-pressed="false" title="Hide steps you have already ticked off">Hide done</button>
+                <button type="button" class="view-chip" data-view="alt-leveling" aria-pressed="false" title="Alt run: only the necessary steps, everything marked (Opt) is hidden">Alt run</button>
+                <button type="button" class="view-chip league" data-view="league-notes" aria-pressed="true" title="Show or hide league-only steps and notes">League</button>
+            </div>
+        </section>
+        <div class="act-rewards">
+            <span class="act-rewards-label">Act rewards</span>
+            <span class="act-chip">+4 Skill Points</span>
+            <span class="act-chip">Free Unique Item</span>
+            <span class="act-chip">⚡ Maps / Endgame Unlock</span>
+            <span class="act-legend" role="group" aria-label="Colour key">
+                <span class="lg-boss">Boss</span><span class="lg-npc">NPC</span><span class="lg-loc">Location</span><span class="lg-gem">Gem</span><span class="lg-perm">Permanent</span>
+            </span>
+        </div>
+    </div>
+
+    <div class="container act-body">
+        <aside class="act-side">
+            <nav class="zone-rail" id="zoneRail" aria-label="Zones"></nav>
+        </aside>
+
+        <main class="main">
+
+            <details class="info-box" style="border-left: 3px solid var(--steel); margin-bottom: 1.5rem;">
+                <summary style="color: var(--steel);">Routing Notes</summary>
+                <ul class="tip-list">
+                    <li><span class="icon" style="color: var(--burnt);">⚠</span> <strong>Resistance penalty is −50%</strong> here and −60% in maps. Cap fire, cold and lightning before the Beast: it uses all three</li>
+                    <li><span class="icon" style="color: var(--steel);">◆</span> Short act: one hub (Corrupted Expanse), three Dreams in any order, then Oriana and the Beast. <strong>Every combat zone has a waypoint</strong></li>
+                    <li><span class="icon" style="color: var(--steel);">◆</span> Pick the Dream order by your resistances: <strong>cold</strong> for Asala · <strong>lightning and fire</strong> for Doryani · <strong>physical</strong> for Tavakai</li>
+                    <li><span class="icon" style="color: var(--steel);">◆</span> Each person you free opens a <strong>vendor in town</strong>: Asala (gambling), Doryani (caster gear, jewellery), Tavakai (martial weapons)</li>
+                    <li><span class="icon" style="color: var(--steel);">◆</span> Skill points: 2 from Oriana, 2 from Doryani in <strong>the Ziggurat Refuge</strong> after the Beast. That makes <strong>24</strong> for the whole campaign</li>
+                </ul>
+            </details>
+
+            <div class="note change"><span class="label">First version</span>Built in the first days of 1.0 from the official patch notes and community guides, not yet checked step by step in game. Something wrong? <a href="https://github.com/domistae/poe2-leveling/issues/new">Tell us</a>.</div>
+
+            <!-- ALL THAT REMAINS -->
+            <div class="zone-header" id="remains">All That Remains <span class="wp town">HUB TOWN</span></div>
+            <div class="step" data-step="1"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content">Open the <span class="item">Lumerius's Loot</span> chest — the Act V boss drops are in here <span class="reward-tag craft">Exalted + gear</span></div></div>
+            <div class="step" data-step="2"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content">Talk to the <span class="npc">Hooded One</span>, enter the <span class="loc">Corrupted Expanse</span></div></div>
+
+            <!-- CORRUPTED EXPANSE -->
+            <div class="zone-header" id="expanse">Corrupted Expanse <span class="wp">WAYPOINT</span> <span class="lvl">Lvl 61</span></div>
+            <div class="step" data-step="3"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content">Tag the waypoint, talk to the <span class="npc">Hooded One</span></div></div>
+            <div class="note change"><span class="label">Any order</span>The entrances to <span class="loc">Asala's</span>, <span class="loc">Doryani's</span> and <span class="loc">Tavakai's Dream</span> are all here. This page starts with Asala for the <strong>free Unique</strong>. Casters can take Doryani first (caster vendor), martial builds Tavakai (weapon vendor).</div>
+
+            <!-- ASALA'S DREAM -->
+            <div class="zone-header" id="asala">Asala's Dream <span class="wp">WAYPOINT</span> <span class="lvl">Lvl 61</span></div>
+            <div class="step" data-step="4"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content"><span class="skip">(Opt)</span> <span class="loc">Court of the Sacred Waters</span>: talk to <span class="npc">Kaladi, the Water Priestess</span> <span class="reward-tag optional">Pick 1 free Unique</span></div></div>
+            <div class="note cue"><span class="label">Visual cue</span><strong class="cue-title">Waterfall.</strong> The way in to <span class="npc">Kaladi</span> is an <strong>entrance beside a waterfall</strong>, near a checkpoint.</div>
+            <div class="step" data-step="5"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content"><span class="skip">(Opt)</span> <span class="loc">Asala's Ambition</span>: walk up to the statue to wake the <span class="boss">Reverent Warden</span> (loot)</div></div>
+            <div class="step" data-step="6"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content"><span class="step-text">Kill <span class="boss">Asala, the Divine Sekhema</span> (<span class="loc">Dream of Worship</span>)</span></div></div>
+            <div class="note tip"><span class="label">Tactic</span>Nearly all <strong>cold</strong>, and she takes extra lightning. Get away from the ice walls before they explode; the arrow rain cannot be blocked.</div>
+            <div class="step" data-step="7"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content">Open the <span class="item">Cocoon</span>, talk to <span class="npc">Asala</span> (now gambles in town), back to the <span class="loc">Corrupted Expanse</span></div></div>
+
+            <!-- DORYANI'S DREAM -->
+            <div class="zone-header" id="doryani">Doryani's Dream <span class="wp">WAYPOINT</span> <span class="lvl">Lvl 61</span></div>
+            <div class="step" data-step="8"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content"><span class="skip">(Opt)</span> <em>Discarded Prototype</em>: rare in a round chamber (loot) — does not always spawn</div></div>
+            <div class="step" data-step="9"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content"><span class="step-text">Kill <span class="boss">Doryani, the Prodigium</span> (<span class="loc">Dream of Eternity</span>)</span></div></div>
+            <div class="note tip"><span class="label">Tactic</span>Starts with <strong>lightning</strong>, ends with <strong>fire</strong>, and resists both. Move out of range of the uppercut and chest blast: neither can be blocked.</div>
+            <div class="step" data-step="10"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content">Open the <span class="item">Cocoon</span>, talk to <span class="npc">Doryani</span> (now sells caster gear and jewellery in town), back to the <span class="loc">Corrupted Expanse</span></div></div>
+
+            <!-- TAVAKAI'S DREAM -->
+            <div class="zone-header" id="tavakai">Tavakai's Dream <span class="wp">WAYPOINT</span> <span class="lvl">Lvl 61</span></div>
+            <div class="step" data-step="11"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content"><span class="skip">(Opt)</span> <em>Jade Legacy</em>: <span class="boss">Shell of Akoya</span> <span class="reward-tag optional">Jade Amulet</span></div></div>
+            <div class="step" data-step="12"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content"><span class="step-text">Kill <span class="boss">Tavakai, the Ngakuramakoi</span> (<span class="loc">Dream of Legacy</span>)</span></div></div>
+            <div class="note tip"><span class="label">Tactic</span>Mostly <strong>physical</strong>. Stay off the shattered jade on the floor, and roll the Taniwha's breath.</div>
+            <div class="step" data-step="13"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content">Open the <span class="item">Cocoon</span>, talk to <span class="npc">Tavakai</span> (now sells martial weapons in town), back to the <span class="loc">Corrupted Expanse</span></div></div>
+
+            <div class="zone-header">Corrupted Expanse (Return)</div>
+            <div class="step" data-step="14"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content">With all three freed, talk to the <span class="npc">Hooded One</span> → enter <span class="loc">Oriana's Dream</span>, next to the waypoint</div></div>
+
+            <!-- ORIANA'S DREAM -->
+            <div class="zone-header" id="oriana">Oriana's Dream <span class="wp">WAYPOINT</span> <span class="lvl">Lvl 63</span></div>
+            <div class="step" data-step="15"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content">Find <span class="npc">Oriana</span> and hear her story out</div></div>
+            <div class="step" data-step="16"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content"><span class="step-text"><strong>Kill <span class="boss">Oriana, the Fractured</span></strong> (<span class="loc">Church of the Fractured</span>), read the <span class="item">Book of Specialisation</span> <span class="reward-tag perm">+2 Skill Points</span></span></div></div>
+            <div class="note tip"><span class="label">Tactic</span>Physical, no resistances. Her sword fan can also come <strong>out of the portals</strong>; roll the marked line of World Splitter, it cannot be blocked.</div>
+            <div class="note warning"><span class="label">Wait for the book</span>It drops <strong>after her speech</strong>, not when she dies.</div>
+            <div class="step" data-step="17"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content">Leave through the broken church wall → <span class="loc">Domain of the Beast</span></div></div>
+
+            <!-- DOMAIN OF THE BEAST -->
+            <div class="zone-header" id="domain">Domain of the Beast <span class="wp">WAYPOINT</span> <span class="lvl">Lvl 64</span></div>
+            <div class="step" data-step="18"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content"><span class="skip">(Opt)</span> Two <span class="item">Essences</span> on the way (loot)</div></div>
+            <div class="step" data-step="19"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content"><span class="step-text">Open the <span class="item">Loose Membrane</span> at the far end → <span class="loc">Nexus of Nightmare</span></span></div></div>
+            <div class="note tip"><span class="label">Skip the rares</span>They have close to half a million life each and are not needed for anything.</div>
+
+            <!-- NEXUS OF NIGHTMARE -->
+            <div class="zone-header" id="finale">Nexus of Nightmare <span class="wp">WAYPOINT</span> <span class="lvl">Lvl 64</span></div>
+            <div class="step" data-step="20"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content"><span class="skip">(Opt)</span> <span class="item">Strongboxes</span> (loot)</div></div>
+            <div class="step" data-step="21"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content"><span class="step-text">Open the <span class="item">Loose Membrane</span>, <strong>kill <span class="boss">The Beast</span></strong> (Final Campaign Boss)</span></div></div>
+            <div class="note tip"><span class="label">Form 1</span>Physical: beams, tentacles and the big pulse, its hardest physical hit.</div>
+            <div class="note tip"><span class="label">Form 2</span>Slams and stomps, then fire, cold and lightning beams that end in a lightning blast.</div>
+            <div class="note tip"><span class="label">Form 3</span>Leaps and strikes from below, with lightning pillars, a cold explosion and burning ground. Cap <strong>all three</strong> resistances.</div>
+            <div class="note change"><span class="label">1.0.0c</span>Forms 2 and 3 were rebalanced to be <strong>harder overall</strong> but clearer to read, and the "invisible damage" in form 3 is fixed. You now get flask charges between phases.</div>
+            <div class="step" data-step="22"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content">Open <span class="item">The Beast's Loot</span>, talk to <span class="npc">Doryani</span></div></div>
+
+            <!-- THE ZIGGURAT REFUGE -->
+            <div class="zone-header" id="ziggurat">The Ziggurat Refuge <span class="wp town">ENDGAME TOWN</span> <span class="lvl">Lvl 65</span></div>
+            <div class="step" data-step="23"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content"><span class="step-text"><strong>World Map → <span class="loc">The Ziggurat Refuge</span>: talk to <span class="npc">Doryani</span></strong>, follow him down the stairs and talk again <span class="reward-tag perm">+2 Skill Points</span></span></div></div>
+            <div class="note warning"><span class="label">Easy to miss</span>The last 2 points come from this talk, <strong>not</strong> from killing the Beast. Read the book before your first map.</div>
+            <div class="step" data-step="24"><div class="step-check"><div class="checkbox"></div></div>
+                <div class="step-content">Use the Map Device, run your first map → <a href="poe2_endgame_guide.html">Endgame guide</a></div></div>
+
+            <div class="footer-nav">
+                <a href="poe2_act5_guide.html">← Act V</a>
+                <a href="index.html">Index</a>
+                <a href="poe2_endgame_guide.html">Endgame →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="site-footer act-footer">
+        <div class="act-footer-row">
+            <span>Unofficial, fan-made. Path of Exile 2 is © Grinding Gear Games.</span>
+            <span class="act-footer-links"><a href="https://github.com/domistae/poe2-leveling/issues/new">Suggestions</a><a href="https://github.com/domistae/poe2-leveling">GitHub</a></span>
+        </div>
+    </footer>
+    <script src="assets/league.js" defer></script>
+    <script src="assets/progress.js" defer></script>
+</body>
+</html>

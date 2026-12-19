@@ -7,12 +7,14 @@ A static PoE2 (Path of Exile 2) guide site. **Plain HTML, CSS, and JS — nothin
 ```
 poe2-leveling/
 ├── index.html                  # Landing page (Leveling / Endgame / Crafting hub)
-├── poe2_leveling_guide.html    # Leveling hub — Acts I–IV + Interludes
+├── poe2_leveling_guide.html    # Leveling hub — Acts I–VI
 ├── poe2_act1_guide.html        # Act I
 ├── poe2_act2_guide.html        # Act II
 ├── poe2_act3_guide.html        # Act III
 ├── poe2_act4_guide.html        # Act IV
-├── poe2_interludes_guide.html  # Interludes (5.1–5.3)
+├── poe2_act5_guide.html        # Act V
+├── poe2_act6_guide.html        # Act VI
+├── poe2_interludes_guide.html  # Interludes 5.1–5.3 (removed in 1.0, kept as archive)
 ├── poe2_endgame_guide.html     # Endgame / Atlas
 ├── poe2_league_guide.html      # League guide: the current league (seasonal, draft) + previous-leagues archive
 ├── poe2_crafting_codex.html    # Crafting Codex
@@ -88,5 +90,5 @@ League content is kept apart so a new season is a short, predictable edit:
    - Step: `class="step league" data-league="<key>" data-step="<key>-<n>"` — the step id is `<key>-1`, `<key>-2`, … (never a plain number, so it can't clash with route steps; lowercase letters, digits and `-` only, or saved ticks are dropped); the "<short>" tag is generated. League steps are burgundy, count toward progress only while the League view is on, and hide with it.
    - Delete retired notes and steps from the HTML when convenient.
 3. **Colours** — the `--a-league-*` tokens at the top of `assets/act.css` (burgundy). Cue boxes use `--a-cue-*` (sage).
-4. **Patch / league names in prose and SEO tags** — find them with `grep -rn "0\.5\.5\|Forbidden Rites\|Runes of Aldur" *.html`: page titles and meta/og/twitter descriptions, the landing tagline, "Last updated" line, league badge and "Which league" block (`index.html`), the hub version line and its plum league block (`poe2_leveling_guide.html`, marked by a comment), the act headers' `.act-meta`, and league sections of the endgame and crafting pages.
+4. **Patch / league names in prose and SEO tags** — find them with `grep -rn "1\.0\|0\.5\.5\|Forbidden Rites\|Runes of Aldur" *.html`: page titles and meta/og/twitter descriptions, the landing tagline, "Last updated" line, league badge and "Which league" block (`index.html`), the hub version line and its plum league block (`poe2_leveling_guide.html`, marked by a comment), the act headers' `.act-meta`, and league sections of the endgame and crafting pages.
 5. **Patch-change notes** — `<div class="note change"><span class="label">0.5.5 …</span>` in the act pages describe what changed this patch; review or remove them each patch.
