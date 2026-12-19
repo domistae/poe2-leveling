@@ -17,7 +17,7 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>PoE 2 Endgame Guide — Atlas &amp; Storylines (Patch 1.0)</title>
-    <meta name="description" content="Path of Exile 2 patch 1.0 endgame guide. Five new endgame storylines (Fortress / Origins of Divinity, Delirium / Hare and Raven, Breach / Waking the Dreamer, Ritual / Rite of the Nameless, Masters of the Atlas), two core revamps (Abyss, Fate of the Vaal), and Expedition's ocean exploration. Includes the new Atlas tree and the Arbiter of Divinity pinnacle.">
+    <meta name="description" content="Path of Exile 2 patch 1.0 endgame guide: first maps, Waystones, the Fortress route, the new 75-point Atlas tree, Atlas Masters, Citadels and the Arbiter of Divinity, plus Breach, Delirium, Ritual, Abyss, Fate of the Vaal and Expedition.">
     <meta name="author" content="domistae">
     <meta name="theme-color" content="#181410">
     <link rel="canonical" href="https://domistae.github.io/poe2-leveling/poe2_endgame_guide.html">
@@ -25,16 +25,16 @@
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="PoE 2 Leveling Guide">
     <meta property="og:title" content="PoE 2 Endgame Guide — Atlas &amp; Storylines (Patch 1.0)">
-    <meta property="og:description" content="Five new endgame storylines (Fortress, Delirium, Breach, Ritual, Masters of the Atlas), two core revamps (Abyss, Fate of the Vaal), and Expedition's ocean exploration. Patch 1.0.">
+    <meta property="og:description" content="First maps, the Fortress route, the new 75-point Atlas tree, Atlas Masters, Citadels and every league mechanic up to its pinnacle boss. Patch 1.0.">
     <meta property="og:url" content="https://domistae.github.io/poe2-leveling/poe2_endgame_guide.html">
     <meta property="og:image" content="https://domistae.github.io/poe2-leveling/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Path of Exile 2 Endgame Guide — Patch 1.0 (5 storylines + 2 core revamps, Atlas progression)">
+    <meta property="og:image:alt" content="Path of Exile 2 Endgame Guide — Patch 1.0 (Atlas progression and league mechanics)">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="PoE 2 Endgame Guide — Atlas &amp; Storylines (Patch 1.0)">
-    <meta name="twitter:description" content="Five new endgame storylines (Fortress, Delirium, Breach, Ritual, Masters of the Atlas), two core revamps (Abyss, Fate of the Vaal), and Expedition's ocean exploration. Patch 1.0.">
+    <meta name="twitter:description" content="First maps, the Fortress route, the new 75-point Atlas tree, Atlas Masters, Citadels and every league mechanic up to its pinnacle boss. Patch 1.0.">
     <meta name="twitter:image" content="https://domistae.github.io/poe2-leveling/og-image.png">
 
     <meta name="google-site-verification" content="97--Tcu6ftMsekIsByOualijpqUhXa_pOvMME-dgzXM">
@@ -199,7 +199,7 @@
     <div class="container">
         <aside class="sidebar">
             <details class="sidebar-section zones-details" open>
-                <summary class="zones-summary">5 New Endgame Storylines</summary>
+                <summary class="zones-summary">5 Endgame Storylines</summary>
                 <a href="#fortress" class="sidebar-link story">I. Fortress <em>(Origins of Divinity)</em></a>
                 <a href="#delirium" class="sidebar-link story">II. Delirium <em>(Hare and Raven)</em></a>
                 <a href="#breach" class="sidebar-link story">III. Breach <em>(Waking the Dreamer)</em></a>
@@ -207,17 +207,15 @@
                 <a href="#masters-atlas" class="sidebar-link story">V. Masters of the Atlas</a>
             </details>
             <details class="sidebar-section zones-details" open>
-                <summary class="zones-summary">2 Core Revamps</summary>
+                <summary class="zones-summary">More League Mechanics</summary>
                 <a href="#abyss" class="sidebar-link story">Abyss</a>
                 <a href="#fate-of-the-vaal" class="sidebar-link story">Fate of the Vaal</a>
-            </details>
-            <details class="sidebar-section zones-details" open>
-                <summary class="zones-summary">Core since 0.5.5</summary>
                 <a href="#expedition" class="sidebar-link story">Expedition <em>(Ocean Exploration)</em></a>
+                <a href="#conquerors" class="sidebar-link story">Conquerors <em>(current league)</em></a>
             </details>
             <details class="sidebar-section zones-details">
                 <summary class="zones-summary">Atlas Reference</summary>
-                <a href="#atlas-tree" class="sidebar-link system">New Atlas Tree</a>
+                <a href="#atlas-tree" class="sidebar-link system">Atlas Tree</a>
                 <a href="#atlas-changes" class="sidebar-link system">Atlas Layout</a>
             </details>
             <details class="sidebar-section zones-details">
@@ -228,6 +226,7 @@
             </details>
             <div class="sidebar-section">
                 <h2>Roadmap</h2>
+                <a href="#basics" class="sidebar-link system">First Steps</a>
                 <a href="#where-to-start" class="sidebar-link system">Where to Start</a>
                 <a href="#progression-roadmap" class="sidebar-link system">Progression Roadmap</a>
                 <a href="#farming-priority" class="sidebar-link system">Farming Priority</a>
@@ -238,14 +237,13 @@
             <header class="header">
                 <div class="eyebrow">Atlas &amp; Endgame</div>
                 <h1>POE2 Endgame Guide</h1>
-                <div class="subtitle">Five new endgame storylines, two core revamps (Abyss + Temple), Expedition's ocean exploration, and the road to the new apex — the Arbiter of Divinity.</div>
+                <div class="subtitle">From your first Waystone to the Arbiter of Divinity: the Fortress, the Atlas tree, the Masters and every league mechanic.</div>
                 <span class="patch">Patch 1.0</span>
             </header>
 
             <div class="intro-block">
-                <p><strong>Not yet checked against 1.0.</strong> This page still describes the 0.5 endgame, so compare anything expensive with the official patch notes first.</p>
-                <p>0.5 overhauls the endgame around the Atlas below: every mechanic now has a fixed location and a guided questline, and the <strong>Arbiter of Ash has been moved into the Fortress</strong> — the new apex of Path of Exile 2 is the <strong>Arbiter of Divinity</strong> at the Fortress core. Start with the practical <a href="#where-to-start">endgame chapter</a> further down; this map and the index that follows are the lay of the land.</p>
-                <p style="font-size: 0.71875rem; color: var(--text-muted); font-style: italic;">Community names (Breach, Ritual, Delirium, Fortress) are kept as the primary heading for each section; the 0.5 storyline names appear as subtitles. <em>GGG's official key art and reveal present these as 5 storylines; the written 0.5.0 patch-notes intro phrases it as "six."</em></p>
+                <p>Every mechanic has a fixed place on the Atlas and its own questline. The <a href="#fortress">Fortress</a> is the main story: it fills your Atlas tree and ends with the <strong>Arbiter of Divinity</strong>, the top boss of Path of Exile 2.</p>
+                <p>New to maps? Begin with <a href="#basics">First Steps</a>, then <a href="#where-to-start">Where to Start</a>. This page follows patch 1.0, based on the official patch notes and other guides, not on a full run in game.</p>
             </div>
 
             <section class="diagram-wrap">
@@ -343,7 +341,7 @@
                                 <path d="M 56 56 L 64 50" stroke-width="3"/>
                             </svg>
                         </div>
-                        <div class="name">Abyss <span class="pinnacle">Large cracks · revamped tree</span></div>
+                        <div class="name">Abyss <span class="pinnacle">Well of Souls · Vessel of Kulemak</span></div>
                     </div>
 
                     <!-- SW · Delirium -->
@@ -388,32 +386,62 @@
 
                 </div>
                 <div class="diagram-caption">
-                    5 new endgame storylines + 2 core revamps (Abyss, Fate of the Vaal) + Expedition's ocean arranged by compass heading. The <strong>Fortress</strong> is not a fixed compass point — <em>it rises on completing your first tower</em>. The three <strong>Atlas Masters</strong> are Atlas-screen trees rather than mechanic hubs; the <strong>⬢</strong> pips sit on the central Ziggurat spawn, where all three (<strong>Hilda</strong>, <strong>Jado</strong>, <strong>Doryani</strong>) are reached. Their individual camps and sites lie out on the Atlas — see <a href="#masters-atlas">Masters of the Atlas</a> for where each one is. Hub area beneath each name.
+                    Every endgame mechanic, arranged by compass heading. The <strong>Fortress</strong> is not a fixed compass point — <em>it rises on completing your first tower</em>. The three <strong>Atlas Masters</strong> are Atlas-screen trees rather than mechanic hubs; the <strong>⬢</strong> pips sit on the central Ziggurat spawn, where all three (<strong>Hilda</strong>, <strong>Jado</strong>, <strong>Doryani</strong>) are reached. Their individual camps and sites lie out on the Atlas — see <a href="#masters-atlas">Masters of the Atlas</a> for where each one is. Hub area beneath each name.
                 </div>
             </section>
 
 
             <div class="toc">
-                <div class="toc-title">5 New Endgame Storylines</div>
+                <div class="toc-title">5 Endgame Storylines</div>
                 <ol>
                     <li><a href="#fortress">Fortress</a> — <em>Origins of Divinity</em> (also grants the Atlas passive tree)<span class="toc-meta">Rises on first tower · Arbiter of Divinity</span></li>
                     <li><a href="#delirium">Delirium</a> — <em>Hare and Raven</em><span class="toc-meta">Withered Willow · Grand Mirrors · Trial of Madness · 7-wave Simulacrum</span></li>
                     <li><a href="#breach">Breach</a> — <em>Waking the Dreamer</em> · Genesis Tree<span class="toc-meta">Monastery of the Keepers · Vruun · Tul &amp; Esh · Xesht</span></li>
                     <li><a href="#ritual">Ritual</a> — <em>Rite of the Nameless</em><span class="toc-meta">Caer Tarth · King in the Mists · 5-map Rite chain</span></li>
-                    <li><a href="#masters-atlas">Masters of the Atlas</a> — endgame ascendancy-style progression<span class="toc-meta">Doryani · Hilda · Jado · hot-swap UI</span></li>
+                    <li><a href="#masters-atlas">Masters of the Atlas</a> — bonuses you swap before each map<span class="toc-meta">Hilda · Doryani · Jado</span></li>
                 </ol>
 
-                <div class="toc-title" style="margin-top: 1.25rem;">2 Core Campaign Revamps</div>
+                <div class="toc-title" style="margin-top: 1.25rem;">More League Mechanics</div>
                 <ol start="6">
-                    <li><a href="#abyss">Abyss</a> — fixed eastern cracks, revamped Atlas tree<span class="toc-meta">Already core · Kulemak''s Invitation auto-allocated</span></li>
-                    <li><a href="#fate-of-the-vaal">Fate of the Vaal</a> — now core campaign + endgame<span class="toc-meta">Lira Vaal (NE) · Beacons · Tier 4 rooms · Atziri</span></li>
-                </ol>
-
-                <div class="toc-title" style="margin-top: 1.25rem;">Core since 0.5.5</div>
-                <ol start="8">
-                    <li><a href="#expedition">Expedition</a> — <em>Explore the Uncharted Seas</em> with Farrow and Dannig<span class="toc-meta">Ruins of Kingsmarch (SE) · Verisium meteor</span></li>
+                    <li><a href="#abyss">Abyss</a> — cracks across the eastern Atlas<span class="toc-meta">Well of Souls (E) · Vessel of Kulemak</span></li>
+                    <li><a href="#fate-of-the-vaal">Fate of the Vaal</a> — Atziri's Temple<span class="toc-meta">Lira Vaal (NE) · Beacons · Tier 4 rooms · Atziri</span></li>
+                    <li><a href="#expedition">Expedition</a> — <em>Explore the Uncharted Seas</em> with Farrow and Dannig<span class="toc-meta">Ruins of Kingsmarch (SE) · The Aberration</span></li>
+                    <li><a href="#conquerors">Conquerors of Wraeclast</a> — current league only<span class="toc-meta">Stronghold · commanders · castles</span></li>
                 </ol>
             </div>
+
+            <!-- FIRST STEPS -->
+            <section class="storyline lg-meta" id="basics">
+                <div class="storyline-header">
+                    <div>
+                        <h2>First Steps <span class="h2-sub">— Waystones, tablets and the Ziggurat</span></h2>
+                        <div class="storyline-tagline">"What to know before your first map."</div>
+                    </div>
+                    <span class="ordinal">Roadmap</span>
+                </div>
+                <div class="storyline-body">
+                    <p>The endgame starts once you finish <a href="poe2_act6_guide.html">Act VI</a>. Travel to the <strong>Ziggurat Refuge</strong>, the endgame town, and talk to <span class="tag npc">Doryani</span>: he gives you a first Waystone and opens the Atlas.</p>
+
+                    <h3>Waystones</h3>
+                    <ul>
+                        <li><strong>Tier and level.</strong> A Waystone opens one map. Tier 1 is area level 65 and each tier adds one, so Tier 6 is 70, Tier 11 is 75 and Tier 15 is 79. Tier 16 exists only as a corrupted Tier 15.</li>
+                        <li><strong>Going up a tier.</strong> Only a <strong>Powerful Map Boss</strong> drops a Waystone one tier higher than the map. You can also combine three of the same tier into one of the next at the <strong>Forgemaster's Bench</strong> (the old Reforging Bench).</li>
+                        <li><strong>Running out.</strong> Doryani sells Waystones one tier below your highest completed map, and restocks when you level up.</li>
+                        <li><strong>Modifiers cost revives.</strong> A Waystone can have up to 6 modifiers, and each one takes away a revive. At 6 modifiers your first death ends the map.</li>
+                    </ul>
+
+                    <h3>Precursor Tablets</h3>
+                    <p>A tablet goes into the Map Device next to the Waystone and adds something to the map, such as a Breach or a stronger boss. Each tablet has <strong>10 uses</strong>. Better ones, with up to 4 modifiers, come from nodes on the <a href="#atlas-tree">Atlas tree</a>.</p>
+
+                    <h3>Resistances</h3>
+                    <p>Your resistance penalty is <strong>−60% in maps</strong>. Get fire, cold and lightning back to 75% first, then work on chaos: guides suggest about 40–50% by Tier 6 and 75% by Tier 11.</p>
+
+                    <div class="callout warn">
+                        <span class="callout-label">Maps you can lose</span>
+                        Most maps let you come back after a death. These six don't: the <strong>Patriarch Halls</strong>, <strong>Matriarch Halls</strong>, <strong>Sealed Vault</strong>, <strong>Jade Isles</strong>, <strong>Sacred Reservoir</strong> and <strong>Derelict Mansion</strong>. One death ends the attempt, so go in prepared.
+                    </div>
+                </div>
+            </section>
 
             <!-- WHERE TO START — TWO APPROACHES -->
             <section class="storyline lg-meta" id="where-to-start">
@@ -425,7 +453,7 @@
                     <span class="ordinal">Roadmap</span>
                 </div>
                 <div class="storyline-body">
-                    <p>The 0.5 endgame fixed the old "dropped into the Atlas with no direction" problem — and replaced it with the opposite worry: too many options at once. The reassuring part is that the community consensus is <strong>neither opening is wrong</strong>. Two experienced approaches sit side by side; pick the one that fits your build and temperament.</p>
+                    <p>The Atlas offers a lot at once, and most guides agree that <strong>neither opening is wrong</strong>. Two approaches sit side by side; pick the one that fits your build and temperament.</p>
                     <div class="card-grid">
                         <div class="card">
                             <h4>Atlas-first</h4>
@@ -451,75 +479,72 @@
                 <div class="storyline-header">
                     <div>
                         <h2>Endgame Progression Roadmap <span class="h2-sub">— Phase by Phase</span></h2>
-                        <div class="storyline-tagline">"Rush the boss, bank the Atlas points, gear in T11, and let five Arbiter kills finish the tree for you."</div>
+                        <div class="storyline-tagline">"Finish the Fortress story, fill the Atlas tree on the way, gear in T11, then farm what you like."</div>
                     </div>
                     <span class="ordinal">Roadmap</span>
                 </div>
                 <div class="storyline-body">
-                    <p>If <a href="#farming-priority">Farming Priority</a> answers <em>what</em> to play and <a href="#where-to-start">Where to Start</a> answers your opening move, this answers <em>in what order, and when to stop</em>. It front-loads waystone sustain, parks you in low tiers to gear safely, then uses repeated pinnacle kills to auto-complete the Atlas tree instead of grinding every map by hand.</p>
-                    <p>The spine below is the same whichever opening you picked in <a href="#where-to-start">Where to Start</a> — the only real difference is <em>timing</em>. An <strong>Atlas-first</strong> player banks tree nodes before peeling off to gear in Phase 2; a <strong>Mechanic-first</strong> player gears first and returns to the Fortress a little later. Both rejoin at the same Phase 3 pinnacle loop, so neither path changes the steps — just when you take them.</p>
-                    <p><strong>The habit that underpins all of it:</strong> unless you're target-farming a specific mechanic, <strong>rush straight to the map boss</strong>. Regular rares and league content are under-rewarding until the tree is allocated and over-rewarding after, so spend as little time as possible in maps that don't move progression forward.</p>
+                    <p>If <a href="#farming-priority">Farming Priority</a> answers <em>what</em> to play and <a href="#where-to-start">Where to Start</a> answers your opening move, this answers <em>in what order, and when to stop</em>. The steps are the same for both openings; only the timing differs. An <strong>Atlas-first</strong> player does Phase 1 in one go, a <strong>Mechanic-first</strong> player stops to gear up in between.</p>
+                    <p><strong>The habit that underpins all of it:</strong> unless you're farming a specific mechanic, <strong>go straight to the map boss</strong>. Regular rares and league content pay much better once the Atlas tree is filled in.</p>
 
-                    <h3>Phase 1 — First steps &amp; early Fortress</h3>
-                    <p><strong>Atlas-first — bank the sustain passives, then gear.</strong> Rush the <a href="#fortress">Fortress</a> straight to the Enigma Chambers, taking the Atlas-tree nodes that fix waystone sustain and <strong>unlock tablets before anything else</strong>.</p>
-                    <p>At the Ziggurat after the campaign, in order:</p>
+                    <h3>Phase 1 — First maps &amp; the Fortress story</h3>
                     <ol class="step-list">
-                        <li>Open the <strong>Waygate</strong> and clear your first map by rushing the boss (this unlocks your hideout Map Device), then talk to <span class="tag npc">Doryani</span> and <span class="tag npc">Farrow</span> to open your first quests.</li>
-                        <li><strong>Detour to Hilda's camp</strong> for just the <em>first</em> Beast Contract — it unlocks a passive giving a <strong>25% chance to upgrade a normal map boss to a powerful one</strong> (powerful bosses drop waystones one tier higher).</li>
-                        <li>Complete the nearby <strong>Precursor Tower</strong> to raise the Fortress.</li>
-                        <li>Inside the Fortress, don't run every map — path the <strong>shortest route to each objective</strong> (the pinnacle auto-completes whole sections later). Route the <a href="#fortress">Ancient Gateway → Burning Monolith → Eastern/Western Gateways → the two Enigma Chambers</a>; the Enigma bosses give the two Crisis Fragments for the <strong>Arbiter of Ash</strong>.</li>
+                        <li>Clear your first map, then talk to <span class="tag npc">Doryani</span> and <span class="tag npc">Farrow</span> for your first quests.</li>
+                        <li><strong>Visit Hilda's Campsite</strong>, just south-west of the start, and kill her first <strong>Great Beast</strong>. Take <em>Mighty Prey</em>: a <strong>25% chance to turn a map boss into a Powerful one</strong>, which means higher Waystones.</li>
+                        <li>Complete the nearby <strong>Precursor Tower</strong> to raise the <a href="#fortress">Fortress</a>, then clear the <strong>Ancient Gateway</strong> to open its maps.</li>
+                        <li>Visit the <strong>Burning Monolith</strong> for the next quest, then do both sides: <strong>Western Gateway and Enigma Chamber</strong>, <strong>Eastern Gateway and Enigma Chamber</strong>.</li>
+                        <li>Return to the Burning Monolith and kill the <span class="tag pinnacle">Arbiter of Ash</span>.</li>
                     </ol>
                     <div class="info-box">
-                        <h3>Waystone sustain &amp; Fortress quest gates</h3>
+                        <h3>Waystones &amp; Atlas points</h3>
                         <ul>
-                            <li><span class="icon">◆</span><span>Always run your <strong>highest tier</strong>.</span></li>
-                            <li><span class="icon">◆</span><span>The Fortress questline is <strong>tier-gated</strong>: advancing Origins-of-Divinity — and unlocking the next Atlas-tree section — needs <strong>T6 / T11 / T14</strong> map completions as minimums. A hard quest gate, distinct from the gear/ilvl phases in <a href="#farming-priority">Farming Priority</a>.</span></li>
-                            <li><span class="icon">◆</span><span><span class="tag npc">Doryani</span> sells waystones <strong>one tier below</strong> your highest completed — clear a T7, buy a few backup T6s; clear a T12, buy backup T11s.</span></li>
+                            <li><span class="icon">◆</span><span>Run your <strong>highest tier</strong> on maps with a Powerful boss: only those drop the next tier.</span></li>
+                            <li><span class="icon">◆</span><span>The Fortress asks for higher tiers as you go deeper. The Gateway bosses drop several Waystones, so use a good one there. The Enigma Chambers always drop the same fragment, so use the lowest tier they accept.</span></li>
+                            <li><span class="icon">◆</span><span>Only Fortress maps <strong>with an icon</strong> and quest objectives give core Atlas points. Skip the rest, and skip any icon map that's dangerous for your build: there are far more points than you need.</span></li>
                         </ul>
                     </div>
                     <div class="callout tip">
                         <span class="callout-label">Ascendancy breadcrumb</span>
-                        Take each Ascendancy as your level lines up with the trials. The <strong>3rd is best run as a Trial of the Sekhemas from a level-60 Djinn Barya</strong> (grabbable as early as the low 60s); prepare for it with <strong>Honour Resistance</strong> and as high a <strong>maximum Honour</strong> pool as you can, since the trial drains Honour whenever you take hits. The 4th comes around level 85 — a level-75 four-trial Djinn Barya from Tier 11 maps is the easiest 4th-trial key.
+                        Take each Ascendancy as your level lines up with the trials. The <strong>3rd is best run as a Trial of the Sekhemas from a level-60 Djinn Barya</strong> (grabbable as early as the low 60s); prepare for it with <strong>Honour Resistance</strong> and as high a <strong>maximum Honour</strong> pool as you can, since the trial drains Honour whenever you take hits — damage to your <a href="#runic-ward">Runic Ward</a> included. The 4th comes around level 85 — a level-75 four-trial Djinn Barya from Tier 11 maps is the easiest 4th-trial key.
                     </div>
                     <div class="callout warn">
                         <span class="callout-label">When to bail</span>
-                        If area-level requirements outpace your character, <strong>don't grind individual Fortress nodes</strong> — pivot to a league mechanic to gear up. By the time you reach the Enigma Chambers you already have enough points for solid waystone sustain.
+                        If the Fortress gets too hard for your character, <strong>don't force it</strong> — switch to a league mechanic to gear up, then come back.
                     </div>
 
                     <h3>Phase 2 — Gear in T11, don't rush T15</h3>
-                    <p>The biggest mistake is sprinting to T15 unprepared. <strong>Tier 11 = Area Level 75</strong>, so drops are item level 75 — enough for most of the rolls a build actually wants, and exactly where <a href="#atlas-tree">Section 3 of the Atlas tree</a> begins to apply. Pushing to T15 for ilvl 82 chases lower-weight, marginal upgrades at far higher risk. <strong>Park in T11</strong>, finish your gear and levels, then push.</p>
+                    <p>The biggest mistake is sprinting to T15 unprepared. <strong>Tier 11 = Area Level 75</strong>, so drops are item level 75 — enough for most of the rolls a build actually wants, and the level at which the last part of the <a href="#atlas-tree">Atlas tree</a> starts to work. Pushing higher chases lower-weight, marginal upgrades at far higher risk. <strong>Park in T11</strong>, finish your gear and levels, then push.</p>
                     <p style="font-size: 0.71875rem; color: var(--text-muted); font-style: italic;">For exact item-level and modifier-tier breakpoints, defer to <a href="https://poe2db.tw/us/" target="_blank" rel="noopener">PoE2DB</a> rather than memorising numbers here — it is the source of truth.</p>
-                    <p>While parked in T11, gear via the mechanic that suits your build, and take <strong>one Doryani point</strong> from a nearby corrupted nexus (the extra revival makes harder maps safer). The canonical opener is <strong>Abyss → Breach</strong>: Abyss for raw currency, good Omens, and universally useful Desecrated Bones, then Breach for build jewellery (especially early belts). <strong>Abyss → Ritual</strong> is an equally valid alternative if you'd rather chase league-start uniques — it's down to playstyle. A clean Phase-2 order: Doryani point → <strong>Abyss</strong> (Well of Souls → kill <strong>Kulemak</strong>) → <strong>Breach</strong> (Monastery of the Keepers → Hives + Colony → kill <strong>Xesht</strong>). <strong>Delirium is an early skip</strong> — if you enjoy it, pick it up a little later for the amulet anoints rather than slotting it here.</p>
+                    <p>While parked in T11, gear via the mechanic that suits your build, and cleanse <strong>one Corrupted Nexus</strong> for <span class="tag npc">Doryani</span> (<em>Stitch the Flesh</em> gives an extra revive in every map). The usual opener is <strong>Abyss → Breach</strong>: Abyss for raw currency, good Omens, and universally useful Desecrated Bones, then Breach for build jewellery (especially early belts). <strong>Abyss → Ritual</strong> is an equally valid alternative if you'd rather chase league-start uniques. <strong>Delirium is an early skip</strong> — if you enjoy it, pick it up a little later for the amulet anoints.</p>
                     <div class="callout tip">
                         <span class="callout-label">Two quest tips</span>
-                        Don't run a mechanic's own tablets while questing it — they add more of it and slow you down — and skip its size/spawn tree nodes until the quest is done. If a sub-tree node won't allocate, it's gated behind that mechanic's boss kill; keep progressing.
+                        Don't run a mechanic's own tablets while questing it — they add more of it and slow you down — and skip its size/spawn tree nodes until the quest is done. If a sub-tree node won't allocate, it's gated behind that mechanic's questline or boss kill; keep progressing.
                     </div>
 
-                    <h3>Phase 3 — The Origin Tower pinnacle</h3>
-                    <p>Once geared for T15: clear the <strong>Matriarch</strong> and <strong>Patriarch Halls</strong> for the <strong>Origin Cradle</strong> and <strong>Origin Spark</strong>, combine them at the <strong>Precursor Reactor</strong> for the <strong>Origin Core</strong>, place it atop the <strong>Origin Tower</strong>, and fight the <span class="tag pinnacle">Arbiter of Divinity</span>. On the kill, activate a perimeter <strong>Tower Relay</strong> to auto-complete one region (~40 points) — start bottom-left for faster Atlas reveal toward Ritual. (See the <a href="#fortress">Fortress section</a> for the full key chain.)</p>
+                    <h3>Phase 3 — The Halls and the Arbiter of Divinity</h3>
+                    <p>Once geared for T15: clear the <strong>Patriarch Halls</strong> for the <strong>Origin Spark</strong> and the <strong>Matriarch Halls</strong> for the <strong>Origin Cradle</strong>. One death loses the map. Combine both keys at the <strong>Precursor Reactor</strong> into an <strong>Origin Core</strong>, take it up the <strong>Origin Tower</strong> and fight the <span class="tag pinnacle">Arbiter of Divinity</span>. Most players fill the Atlas tree at about this point.</p>
 
-                    <h3>Phase 4 — Fast 100% Fortress completion (the Arbiter loop)</h3>
-                    <p>The fastest route to a full tree is to <strong>kill the Arbiter of Divinity five times total</strong>, auto-completing a region each time. Spec <span class="tag npc">Doryani</span>'s master tree for exploration (extra revival, faster traversal, extra Atlas reveal on map-boss kills). From a wall tower, path outward, clearing <strong>corrupted nexuses</strong> on the way (each gives a Doryani point; that quest closes after the third nexus plus a guaranteed <strong>Immured Fury</strong> <em>(name unverified)</em> kill). Hunt <strong>Matriarch/Patriarch Halls</strong> — paired <strong>orange beams</strong> — collect a set, re-kill the Arbiter, auto-complete an unexplored-behind region, run its new wall tower, and repeat to five. Remember: auto-complete skips the <strong>Precursor Towers</strong>, so run those by hand for the last points.</p>
-                    <div class="callout tip">
-                        <span class="callout-label">Atlas-tree pinpoints (not a full order)</span>
-                        <ul style="margin: 0.4rem 0 0; padding-left: 1.1rem;">
-                            <li><strong>Prioritise first:</strong> waystone-drop-chance and tablet-unlock nodes — these fix sustain and stop you dropping tiers.</li>
-                            <li><strong>Then:</strong> monster-effectiveness / quantity nodes (more drops across the board) once your build can take the extra danger.</li>
-                            <li><strong>Right after the first Arbiter of Divinity kill:</strong> the top-tree nodes that scale waystone and tablet modifiers — the single biggest loot multiplier on the tree.</li>
-                            <li><strong>Later:</strong> generic map nodes (rare/magic monsters, pack size, item rarity), then the league sub-trees you actually farm.</li>
-                        </ul>
-                    </div>
-
-                    <h3>Phase 5 — Side content (finishing the sub-trees)</h3>
-                    <p>With the main tree done, mop up the remaining mechanic sub-trees — easiest to hardest:</p>
+                    <h3>Phase 4 — Finish the tree, then farm the bosses</h3>
                     <ul>
-                        <li><strong><a href="#ritual">Ritual</a></strong> (Caer Tarth): offer tribute for <em>An Audience With The King</em> → use it on a Crux of Nothingness → kill the <strong>King in the Mists</strong> → return the head to the Effigy → run the 5-map Rite chain → kill <strong>Bodach</strong> <em>(name unverified)</em>. No ritual tablets during the quest.</li>
-                        <li><strong><a href="#fate-of-the-vaal">Fate of the Vaal</a></strong> (Vaal City): run city nodes until blocked → kill the <strong>Architect</strong> to open more → build a road to the temple top, attach rooms, connect Atziri's and the royal-access chambers → kill <strong>Atziri</strong> (≈6 points).</li>
-                        <li><strong><a href="#delirium">Delirium</a></strong> (Grand Mirror): push maps to 100% delirium → clear the 7-stage Simulacrum for the Raven's Reflection → Withered Willow → kill <strong>Tangmazu</strong> <em>(name unverified)</em>. Non-fog passive maps first, &gt;100% fog maps last.</li>
-                        <li><strong><span class="tag npc">Hilda</span></strong> — kill the remaining three Great Beasts (her tree also enables scavenging for extra uniques).</li>
-                        <li><strong><span class="tag npc">Jado</span></strong> (order of the Jinn) — start at the <strong>Sealed Vault</strong>, then complete the Jade Isles, Derelict Mansion, and Sacred Reservoir <em>(latter three site names unverified)</em>; best for Exceptional Items and Lineage Supports.</li>
-                        <li><strong><a href="#expedition">Expedition</a> — Grand Expedition</strong> (Kingsmarch): the logbook chain Medved → Vorana → Uhtred → Olroth, then take the Triskelion item and sail to the Verisium Crater. No Atlas sub-tree yet, so this is the natural end of progression.</li>
+                        <li><strong>Points still missing?</strong> Run Fortress maps with an icon until you have all 75. Every Arbiter of Ash and Arbiter of Divinity kill gives points as well.</li>
+                        <li><strong>Citadels.</strong> Once the Fortress story is done, look for the three Citadels. Their bosses drop the Crisis Fragments for another Arbiter of Ash — see <a href="#citadels">Citadels</a>.</li>
+                        <li><strong>Halls.</strong> More Patriarch and Matriarch Halls appear out on the Atlas, marked by smooth <strong>orange beams</strong>. Each pair is another Arbiter of Divinity fight.</li>
                     </ul>
+                    <div class="callout warn">
+                        <span class="callout-label">Old advice to ignore</span>
+                        "Kill the Arbiter of Divinity five times to complete the Fortress for you" no longer works. 1.0 removed that mechanic.
+                    </div>
+
+                    <h3>Phase 5 — Side content</h3>
+                    <p>With the main tree done, mop up the mechanic trees you care about:</p>
+                    <ul>
+                        <li><strong><a href="#ritual">Ritual</a></strong> (Caer Tarth): offer Tribute for <em>An Audience With The King</em> → kill the <strong>King in the Mists</strong> → bring his head to the Effigy → run the 5-map Rite chain → kill <strong>the Bodach</strong>. No ritual tablets during the quest.</li>
+                        <li><strong><a href="#fate-of-the-vaal">Fate of the Vaal</a></strong> (Vaal City): run city nodes until blocked → kill the <strong>Architect</strong> to open more → build a road to the temple top, attach rooms, connect Atziri's and the royal-access chambers → kill <strong>Atziri</strong>.</li>
+                        <li><strong><a href="#delirium">Delirium</a></strong> (Withered Willow): push a fog bank to 100% → clear the 7-wave Simulacrum for the <em>Raven's Reflection</em> → place it at the Withered Willow → kill <strong>Tangmazu</strong>.</li>
+                        <li><strong><a href="#masters-atlas">Masters</a></strong>: finish <span class="tag npc">Hilda</span>'s Great Beasts, then <span class="tag npc">Doryani</span>'s Corrupted Nexuses and the <strong>Immured Fury</strong>. Leave <span class="tag npc">Jado</span>'s four maps for last: they're the hardest, and one death loses them.</li>
+                        <li><strong><a href="#expedition">Expedition</a></strong> (Kingsmarch): follow the quest logbooks — Makoru's → Vorana's → Uhtred's → Olroth's — then reforge the Triskelion and sail to the Verisium Crater for <strong>The Aberration</strong>.</li>
+                    </ul>
+                    <p>League bosses (Xesht, Tangmazu, the Bodach, the Vessel of Kulemak, Atziri) give <strong>3 points</strong> for their own tree per kill. The Aberration gives <strong>6</strong>.</p>
                 </div>
             </section>
 
@@ -535,22 +560,22 @@
                 <div class="storyline-body">
                     <p>The endgame league mechanics serve different purposes at different points in your endgame progression. Engaging the wrong one too early (e.g. juicing Abyss before your gear can take it) wastes time; engaging the wrong one too late (e.g. chasing Ritual unique-window drops for league-start gear after you've already crafted your own) wastes opportunity. The matrix below is the rough community consensus on what to prioritise when.</p>
                     <p style="font-size: 0.71875rem; color: var(--text-muted); font-style: italic;">These phases track your <strong>gear / item-level maturity</strong> — not the Fortress quest gates. You can be deep into the Origins-of-Divinity questline (T11+) and still sit in the "Early" column here if your gear isn't built yet. The tier ranges are a rough guide to gear readiness, not a hard gate.</p>
-                    <p><strong>Constant background:</strong> the <a href="#fortress">Fortress</a> is your core progression no matter where you are — every map you run, mix it in. It's the only source of the new Atlas tree points, and the Atlas tree is what unlocks the bonuses that make every other mechanic worth farming.</p>
+                    <p><strong>Constant background:</strong> the <a href="#fortress">Fortress</a> is your core progression no matter where you are — its icon maps and quests are the only source of core Atlas points, and the <a href="#atlas-tree">Atlas tree</a> is what makes every other mechanic worth farming.</p>
 
                     <h3 class="sub-title">The three phases</h3>
                     <div class="card-grid">
                         <div class="card">
                             <h4>Early — Rare Gear &amp; League-Start Uniques</h4>
                             <div class="role">Maps T1–T8 · before crafted gear</div>
-                            <p><strong>Expedition</strong> — predictable rare gear from vendor artifact-spend at the Ruins of Kingsmarch. Easy to bank what you need.</p>
+                            <p><strong>Expedition</strong> — every Verisium Remnant shows its reward before you fight for it, so you always know what you get. Needs little more than a build that clears packs.</p>
                             <p><strong>Breach</strong> — Wombgifts feed the Genesis Tree for early jewellery (rings, amulets, belts). Hit resistance caps faster than any other source.</p>
-                            <p><strong>Ritual</strong> — reward window is Unique-or-Omen only in 0.5. Chase league-start uniques here while their prices are highest.</p>
+                            <p><strong>Ritual</strong> — the reward window only holds uniques and Omens. Chase league-start uniques here while their prices are highest.</p>
                             <p><strong>Abyss</strong> — the lowest-effort currency dump: Divines plus universally useful Desecrated Bones and Omens, at low risk. Farm it for raw income now — its precision-crafting use (Well of Souls targeting) comes later, in Mid.</p>
                         </div>
                         <div class="card">
                             <h4>Mid — Crafted Jewels &amp; Targeted Uniques</h4>
                             <div class="role">Maps T9–T14 · rare gear done</div>
-                            <p><strong>Breach</strong> — high-tier Breach rings, the new <em>jewel catalysts</em> for passive-tree jewels, and pinnacle-boss uniques (Hands of Wisdom and Action, Controlled Metamorphosis, Zest of the Storm).</p>
+                            <p><strong>Breach</strong> — high-tier Breach rings, <em>jewel catalysts</em> for passive-tree jewels, and pinnacle-boss uniques (Hands of Wisdom and Action, Controlled Metamorphosis, Zest of the Storm).</p>
                             <p><strong>Delirium</strong> <em>(optional — pick it up here if you enjoy it)</em> — first amulet anoints (one emotion combo is often a bigger power spike than any single item upgrade), plus liquid emotions for best-in-slot jewel crafts. The mod pool is broader than any other crafting source.</p>
                             <p><strong>Abyss</strong> — Well of Souls precision: shrink the desecrated mod pool to near-100% certainty on a single targeted modifier. Use this for the one mod a craft is missing.</p>
                             <p style="margin-top: 0.6rem; padding-top: 0.5rem; border-top: 1px dashed var(--border-subtle); font-style: italic; color: var(--text-muted); font-size: 0.71875rem;"><strong>Skip mid-game Ritual.</strong> Once the Rite of the Nameless quest is done, rituals can stack up to <strong>5 map bosses</strong> in a single encounter — punishing unless your build is already late-game.</p>
@@ -567,20 +592,20 @@
                     </div>
 
                     <h3 class="sub-title">Stacking strategy — Precursor Tablets</h3>
-                    <p>Tablets you collect from precursor-tower bosses let you <strong>add a mechanic to every map in the tower's area-of-effect</strong>. The phase you're in determines how to stack them:</p>
+                    <p>A tablet <strong>adds its mechanic to the map you open</strong> with it. The phase you're in determines how to stack them:</p>
                     <ul>
-                        <li><strong>Early</strong> — one mechanic per map (your character isn't ready for stacked density). Pick the one matching the gap you most need to fill: <strong>Expedition</strong> for gear, Ritual for uniques, Breach for jewellery, Abyss for raw currency.</li>
+                        <li><strong>Early</strong> — one mechanic per map (your character isn't ready for stacked density). Pick the one matching the gap you most need to fill: Expedition for picked rewards, Ritual for uniques, Breach for jewellery, Abyss for raw currency.</li>
                         <li><strong>Mid</strong> — two mechanics per map. Common combinations: Breach + Delirium (jewel-focused), Breach + Abyss (currency-focused), Abyss + Delirium (crafting-focused).</li>
-                        <li><strong>Late</strong> — two tablets of <em>the same mechanic</em> plus an Overseer tablet (+1 monster area level). Double Ritual for omens, double Delirium for juiced maps. By this point you have enough currency to buy what you don't farm.</li>
+                        <li><strong>Late</strong> — two tablets of <em>the same mechanic</em> plus an Overseer tablet (makes the map boss Powerful). Double Ritual for omens, double Delirium for juiced maps. By this point you have enough currency to buy what you don't farm.</li>
                     </ul>
 
-                    <h3 class="sub-title">Atlas tree priorities (first 30 points)</h3>
-                    <p>Early Atlas tree allocation makes the campaign-to-mapping transition vastly smoother. Two opposing philosophies:</p>
+                    <h3 class="sub-title">Atlas tree choices</h3>
+                    <p>The order to fill the tree in is under <a href="#atlas-tree">What to take first</a>. Its choice nodes pull in two directions:</p>
                     <ul>
-                        <li><strong>Easier game</strong> — pick nodes that apply <em>shrine buffs to your character on boss-arena entry</em>, that grant extra reward rerolls, that increase your damage against rares. Lowers the difficulty floor while you out-gear it.</li>
-                        <li><strong>More rewards</strong> — pick the inverse: <em>apply shrine buffs to the boss instead</em>, harder fights but specialised loot. Better once your build is established.</li>
+                        <li><strong>Easier game</strong> — for example, <em>shrine buffs for you</em> when you enter the boss arena. Good while you're still gearing.</li>
+                        <li><strong>More rewards</strong> — the reverse: <em>shrine buffs for the boss</em>, a harder fight with better loot. Better once your build is established.</li>
                     </ul>
-                    <p>Most builds want the first track until they've cleared the first pinnacle, then switch toward the second — these are <strong>MultiChoice</strong> nodes, toggleable between their options at any time, so the switch itself is free. Note the Atlas tree <em>as a whole</em> has <strong>no respec</strong>: plan your permanent allocations carefully early on, though you'll eventually earn enough points to fill out the rest regardless.</p>
+                    <p>You can switch these choices at any time, so start easy and change over later.</p>
                 </div>
             </section>
 
@@ -595,14 +620,14 @@
                 </div>
                 <div class="storyline-body">
                     <h3>Hub: <span class="tag hub">The Monastery of the Keepers</span> (South)</h3>
-                    <p>First endgame Breach introduces <span class="tag npc">Alith</span>, a Keeper of the Flame — an ancient order of monks dedicated to preventing the Hiveborn from entering the world. She recruits you and sends you south to the monastery. Along the way you encounter more breaches — and the first new mechanic.</p>
+                    <p>First endgame Breach introduces <span class="tag npc">Ailith</span>, a Keeper of the Flame — an ancient order of monks dedicated to preventing the Hiveborn from entering the world. She recruits you and sends you south to the monastery. Along the way you encounter more breaches — and the first new mechanic.</p>
 
-                    <h3>New Breach mechanics</h3>
+                    <h3>Breach mechanics</h3>
                     <ul>
                         <li><strong>Progress bar</strong> on starting a breach — shows time-to-close and how much each kill extends it. Reaching 100% creates a <strong>Stabilised Breach</strong>, which spawns new challenges at its start point.</li>
                         <li><strong>Hiveblood</strong> accumulates from killing Hiveborn generally (stabilised Breaches and Marshal drops are the densest sources, but any Hiveborn kill contributes) — it's the resource needed to feed the Genesis Tree.</li>
-                        <li>Sometimes you''ll attract a <span class="tag boss">Vruun, Marshal of Xesht</span> — drops <strong>Wombgifts</strong>.</li>
-                        <li>Completing nearby maps grants points for the (revamped) <strong>Breach Atlas Passive Tree</strong>.</li>
+                        <li>Sometimes you'll attract a <span class="tag boss">Vruun, Marshal of Xesht</span> — drops <strong>Wombgifts</strong>.</li>
+                        <li>Breach maps around the Monastery grant points for the <strong>Breach Atlas Passive Tree</strong>.</li>
                     </ul>
 
                     <h3>Crafting — The Genesis Tree</h3>
@@ -612,27 +637,28 @@
                         <li>Feeding the tree regrows branches — <strong>15 allocation points</strong> across the tree control base type, mod selection, mod tier, even <em>new exclusive base types</em> (one with a free spirit skill, one with a built-in rune socket).</li>
                         <li>Right branch → new <strong>caster mods on rings</strong> (extra spell elemental damage, niche options like unleash-seal generation rate).</li>
                         <li>Left branch → new <strong>minion mods on rings</strong> — closes the long-standing gap between attack-only and caster/minion crafting density.</li>
-                        <li>Also covers belts and currency — e.g. a belt mod granting added lightning damage. New <strong>jewel catalysts</strong> (distinct from the existing jewellery catalysts that quality up rings and amulets) add quality to <em>passive-tree jewels</em> — letting you push attack-modifier jewels well past their normal ceiling.</li>
+                        <li>Also covers belts and currency — e.g. a belt mod granting added lightning damage. <strong>Jewel catalysts</strong> (distinct from the existing jewellery catalysts that quality up rings and amulets) add quality to <em>passive-tree jewels</em> — letting you push attack-modifier jewels well past their normal ceiling.</li>
                         <li><strong>Currency branch (Exalted path):</strong> <em>For the Price of One</em> births one extra Exalted Orb each time you birth one; <em>Riches Beget Riches</em> adds a chance to birth <strong>ten</strong> more; <em>Refuse Emptiness</em> blocks Orbs of Annulment and Transmutation from the pool, concentrating it toward pure Exalted.</li>
                         <li><strong>Amulet branch:</strong> <em>Imbue the Body</em> guarantees a chosen resistance on birthed amulets (e.g. Fire), with a follow-up node raising that resistance's <strong>minimum modifier level</strong>. <em>Jewel of the Lords</em> is a multi-select node granting a <strong>Breachlord mutation</strong> — e.g. Xoph's, making Volcanoes crit twice as often.</li>
-                        <li><strong>Ring branch:</strong> can birth <strong>Breach Rings</strong> at higher quality than otherwise obtainable; combined with a currency-branch item this reaches <strong>65% max quality</strong> — a strong Mind Over Matter target.</li>
+                        <li><strong>Ring branch:</strong> can birth <strong>Breach Rings</strong> at higher quality than otherwise obtainable. <em>Essence of the Breach</em> adds +20% maximum quality as a fractured modifier; 1.0 caps the quality on any item at <strong>50%</strong>.</li>
+                        <li><strong>Rare amulets:</strong> of the special amulets, Lament is the most common, Portent is rarer and Absent is the rarest.</li>
                         <li><strong>Belt branch:</strong> also rolls minion and caster mods. Minion tiers <em>Stench of Carrion</em> → <em>Necrosis</em> (always one) → <em>Wrapped in Dread</em> (always two); caster tiers <em>Imperfect Sacrifice</em> → <em>Sorcerer's Scar</em> (always one) → <em>Branded with Hexes</em> (always two). <!-- VERIFY ring vs belt split on live tree --></li>
                         <li><strong>Free respec</strong> — toggle nodes on/off any time.</li>
                     </ul>
 
-                    <h3>Breach Domains — Hiveborn Incursion (pinnacle <span class="tag pinnacle">Tul &amp; Esh</span>)</h3>
-                    <p>Breachstone splinters stack into a special wombgift that turns in at the Genesis Tree for a <strong>Breachstone</strong>. Use it on the hiveborn foothold — <strong>Breach Domains</strong> spawn on the Atlas, and the Breachstone reveals the maps inside. Encounters within a domain:</p>
+                    <h3>Breach Strongholds — <span class="tag pinnacle">Tul &amp; Esh</span></h3>
+                    <p><strong>300 Breach Splinters</strong> form a <em>Revelatory Wombgift</em>, which the Genesis Tree turns into a <strong>Breachstone</strong>. The quest gives you the first one. Use it on the Atlas to reveal a <strong>Breach Stronghold</strong>:</p>
                     <ul>
-                        <li><strong>Outskirts — Breach Hives</strong> — fuelled by the Keepers' flame; burn them by walking through. Each one destroyed pulls more Hiveborn; encounters are <em>extra rewarding for Wombgifts</em>.</li>
-                        <li><strong>Sky Hives</strong> — a multi-wave encounter defending <span class="tag npc">Ailith</span> while she closes the domain.</li>
-                        <li><strong>Sky Fortresses (central Sky Hive)</strong> — the deep objective. A new pair of bosses, <span class="tag pinnacle">Tul &amp; Esh</span>, the Breach Lords. Defeating them drops the key to the Breach pinnacle.</li>
+                        <li><strong>Breach Hives</strong> (outer maps) — defend <span class="tag npc">Ailith</span> while she burns out the Hive. <em>Good for Wombgifts</em>, and these maps give Breach Atlas points.</li>
+                        <li><strong>Hive Fortress</strong> — a bigger, multi-wave version. You need to clear one to reach the centre.</li>
+                        <li><strong>Hive Colony</strong> (centre) — the Breachlords <span class="tag pinnacle">Tul &amp; Esh</span>. They drop the <strong>Breachlord Sac</strong>.</li>
                     </ul>
-                    <p>After the questline, breach domains spawn randomly on the Atlas. Each needs its own breachstone, sky-hive purge, and lord kill. Repeating these unlocks <strong>Xesht</strong> — fight him by communing with the Dreamer back at the monastery.</p>
+                    <p>Take the Sac to the Dreamer, through the hidden passage next to the Genesis Tree, and enter the Twisted Domain to fight <strong>Xesht</strong>. Each kill gives 3 Breach Atlas points.</p>
 
-                    <h3>New Atlas-tree highlights</h3>
+                    <h3>Breach tree highlights</h3>
                     <ul>
-                        <li>Breach Hives spawn outside Hiveborn Domains.</li>
-                        <li>Alith gains hive-attack abilities (e.g. next wave forced Magic — way harder, way more loot).</li>
+                        <li>Breach Hives spawn outside Strongholds.</li>
+                        <li>Ailith gains hive-attack abilities (e.g. next wave forced Magic — way harder, way more loot).</li>
                         <li>Marshal of Xesht gains a set of <em>Lineage Supports</em>.</li>
                         <li>Xesht drops his head when killed → return to Genesis Tree, grow a <em>grasping orchid</em>. Putting rings on its fingers seems to make it happy.</li>
                     </ul>
@@ -646,19 +672,14 @@
                         <h2>Expedition <span class="h2-sub">— Ocean Exploration (Rog &amp; Gwennen)</span></h2>
                         <div class="storyline-tagline">"Set out to find the crater of a fallen star — a meteor of pure Verisium."</div>
                     </div>
-                    <span class="ordinal">Core since 0.5.5</span>
+                    <span class="ordinal">Expedition · Ocean</span>
                 </div>
                 <div class="storyline-body">
-                    <div class="callout warn">
-                        <span class="callout-label">Core since 0.5.5 — written for 0.5</span>
-                        Ocean exploration arrived in 0.5 as part of the Runes of Aldur league and went <strong>core in 0.5.5</strong>, together with Farrow and Dannig. This section still describes it as it was in 0.5; the league-only parts are summarised under <a href="poe2_league_guide.html#runes-of-aldur">previous leagues</a>.
-                    </div>
-
                     <h3>Hub: <span class="tag hub">The Ruins of Kingsmarch</span> (South-East)</h3>
-                    <p>The Atlas now has a south-eastern coastline with the open ocean beyond. <strong>The Ruins of Kingsmarch</strong> is the hub — the town from Act 4 in ruins after the cataclysm. The ocean questline is driven by <span class="tag npc">Rog</span>, searching for his wife <span class="tag npc">Gwennen</span>; <span class="tag npc">Dannig</span> leads the Kalguuran expeditions, with <span class="tag npc">Farrow</span> joining the crew. You set out to explore the ocean, investigate the tombs of fallen Kalguurans, and seek the crater of a fallen star — a <strong>meteor of pure Verisium</strong>. Logbooks launch the journey.</p>
+                    <p>South-east of the start, the Atlas reaches the coast and the open ocean. <strong>The Ruins of Kingsmarch</strong> is the hub — the town from Act 4 in ruins after the cataclysm. The ocean questline is driven by <span class="tag npc">Rog</span>, searching for his wife <span class="tag npc">Gwennen</span>; <span class="tag npc">Dannig</span> leads the Kalguuran expeditions, with <span class="tag npc">Farrow</span> joining the crew. You set out to explore the ocean, investigate the tombs of fallen Kalguurans, and seek the crater of a fallen star — a <strong>meteor of pure Verisium</strong>. Logbooks launch the journey.</p>
 
-                    <h3>Ocean Exploring (reworked from Logbooks)</h3>
-                    <p>The Logbook mechanic has been reworked into an <strong>Ocean Exploring</strong> mechanic — using a logbook now unveils a section of the ocean with a variety of islands to explore. Hop across them.</p>
+                    <h3>Ocean exploration with Logbooks</h3>
+                    <p>Using a Logbook reveals a section of the ocean with a variety of islands to explore. Hop across them.</p>
                     <ul>
                         <li>Islands with <strong>expeditions</strong>, <strong>grand expeditions</strong>, <em>new bosses</em>, and unique encounters.</li>
                         <li>Volcanic island example: <strong>Voltaxic Sulphite</strong> — blow up sulphite for extra waves; suspicious wall hides a giant ogre that gets bigger and more rewarding the more sulphite you've blown up.</li>
@@ -669,32 +690,21 @@
                         <li>Acquire <strong>more logbooks</strong> by killing runic monsters — marked by large flagpoles around each dig site. Each one extends how far into the ocean you can sail.</li>
                     </ul>
 
-                    <h3>Faction Leaders &amp; Boss chain</h3>
-                    <p>The patch notes confirm four Faction Leaders fought on new islands: <span class="tag boss">Medved</span>, <span class="tag boss">Vorana</span>, <span class="tag boss">Uhtred</span>, and <span class="tag boss">Olroth</span>. Defeating <strong>Olroth</strong> drops the key to the new pinnacle boss.</p>
+                    <h3>The boss chain</h3>
+                    <p>Four quest Logbooks lead you from boss to boss: <strong>Makoru's → Vorana's → Uhtred's → Olroth's</strong>. Finish this chain before you spend Logbooks on farming, because these bosses fill most of your Expedition Atlas tree.</p>
                     <ul>
-                        <li><span class="tag boss">Medved</span> — his tomb has been cracked open. Turns out he''s not as dead as assumed.</li>
-                        <li><span class="tag boss">Vorana</span> — Kalguuran faction leader fought on a new island (added in the released patch notes).</li>
-                        <li>After the first faction leaders, every new logbook lets you <strong>choose direction</strong>. The ocean is enormous — go as deep as you like.</li>
+                        <li><span class="tag boss">Medved</span> — his tomb has been cracked open. Turns out he's not as dead as assumed.</li>
+                        <li><span class="tag boss">Vorana</span> — a Kalguuran faction leader with her own island.</li>
                         <li><span class="tag boss">Uhtred, the Star Drinker</span> — called down the Verisium meteors that powered Kalguuran magic. Killing him drops a truly gigantic meteor into the ocean.</li>
-                        <li>The meteor is shrouded by Verisium energy. To enter you need the <strong>Triskelion Flame</strong>, a Kalguuran artifact that cancels Verisium magic.</li>
-                        <li><span class="tag boss">Olroth, Leader of the Knights of the Sun</span> — guards the Triskelion Flame. Defeat him to gain entry and obtain the key to the pinnacle.</li>
+                        <li><span class="tag boss">Olroth, Leader of the Knights of the Sun</span> — drops the <strong>Shattered Triskelion</strong>, the key to the meteor.</li>
                     </ul>
 
-                    <h3>Pinnacle <span class="tag pinnacle">community name</span></h3>
-                    <p>Accessed via the key dropped by Olroth. The reveal stream called it the "Eldritch Nightmare" / "Eldritch Meristem-bound" — described as the thing growing inside the meristem core of the meteor, with meristem "not available for millennia" that Farrow and Dannig can forge into lost-art artifacts. The released 0.5 patch notes have not yet surfaced an in-game name; the reveal/community label is preserved here for context.</p>
-
-                    <h3>Artifact-spend workflow at Kingsmarch vendors</h3>
-                    <p>The four Kalguuran artifact types (Broken Circle, Order, Black Scythe, Sun) are each spent at a different Kingsmarch vendor. Beyond just <em>buying</em> a piece of gear for one artifact, you can spend additional artifacts on the same item to incrementally improve it without committing to the buy:</p>
-                    <ol>
-                        <li>Refresh the shop with <strong>exotic coinage</strong> for a fresh stock.</li>
-                        <li>Select an item with the right base. One artifact reserves it.</li>
-                        <li>Spend more artifacts to <em>add a modifier</em>, <em>upgrade a modifier's tier</em>, or <em>change a modifier</em>. Repeat until satisfied.</li>
-                        <li>Take the item only when the rolls are worth it. Walk away if not — you only lose the spend, not the artifact reserved up-front.</li>
+                    <h3>Pinnacle: <span class="tag pinnacle">The Aberration</span></h3>
+                    <ol class="step-list">
+                        <li>Reforge the Shattered Triskelion into <strong>The Triskelion Reforged</strong> at the Verisium Anvil.</li>
+                        <li>Talk to <span class="tag npc">Makoru</span> and sail to the <strong>Verisium Crater</strong>.</li>
+                        <li>Kill <strong>The Aberration</strong>, the thing that grew inside the meteor. Each kill gives <strong>6 Expedition Atlas points</strong>; a button then takes you straight back to the ship.</li>
                     </ol>
-                    <div class="callout warn">
-                        <span class="callout-label">Vendor → artifact mapping (verify in-game)</span>
-                        Community reporting on which vendor sells which item class has been inconsistent. The <em>buying / improving</em> flow above is well-attested; the per-vendor item-class assignment is not — cross-check in the live game before committing to a farming plan around a specific vendor.
-                    </div>
                 </div>
             </section>
 
@@ -702,44 +712,33 @@
             <section class="storyline lg-abyss" id="abyss">
                 <div class="storyline-header">
                     <div>
-                        <h2>Abyss <span class="h2-sub">— Core revamp (already in PoE 2; got Atlas placement + tree in 0.5)</span></h2>
-                        <div class="storyline-tagline">"Abyss got an Atlas-tree overhaul and a fixed Atlas placement — but no new storyline."</div>
+                        <h2>Abyss <span class="h2-sub">— The Well of Souls</span></h2>
+                        <div class="storyline-tagline">"Close the cracks, take the bones, then go down to Kulemak."</div>
                     </div>
-                    <span class="ordinal">Core revamp · Abyss</span>
+                    <span class="ordinal">Abyss</span>
                 </div>
                 <div class="storyline-body">
-                    <div class="callout warn">
-                        <span class="callout-label">Note on framing</span>
-                        Abyss is <strong>not</strong> one of the 5 new endgame storylines (those are Fortress, Delirium, Breach, Ritual, and Masters of the Atlas). It's one of the <strong>two core revamps</strong> alongside Fate of the Vaal — both were already in PoE 2; both got Atlas placement, Atlas-tree treatment, and quest framing in 0.5. Concretely: revamped Abyss Atlas Tree, fixed crack-zone on the eastern Atlas, Kulemak's Invitation auto-allocated to the map owner, and Abyss Omens no longer drop below level 65.
-                    </div>
-
                     <h3>Hub: <span class="tag hub">The Well of Souls</span> (East)</h3>
-                    <p>First Abyss encounter in the endgame triggers a quest pointing east. There you'll find <strong>mega abyss cracks on the earth</strong>, leading away from the Well of Souls. This is the model GGG used for league mechanics that <em>didn't</em> get full redesigns — Atlas placement + questline + Atlas tree + a pinnacle, but no new mechanics or crafting system on top.</p>
+                    <p>Your first Abyss in a map starts a quest pointing east, to the <strong>Well of Souls</strong>. Great cracks in the earth, the <strong>Abyss Ravines</strong>, lead away from it across the Atlas. The Well is also where you reveal Desecrated Modifiers on your gear.</p>
 
-                    <h3>The crack chain</h3>
+                    <h3>The questline</h3>
+                    <ol class="step-list">
+                        <li>Follow the Ravines. Every map on one has an Abyss, and completing them grants points for the <strong>Abyss Atlas Tree</strong>.</li>
+                        <li>The last map of each Ravine always has an <strong>Abyssal Depths</strong> with a boss. One death locks you out.</li>
+                        <li>Defeat the Abyssal Commanders <span class="tag boss">Tasgul</span> and <span class="tag boss">Vandroth</span> for <strong>Kulemak's Invitation</strong>.</li>
+                        <li>Return to the Well of Souls and fight the <span class="tag pinnacle">Vessel of Kulemak</span>.</li>
+                    </ol>
+
+                    <h3>Pinnacle: <span class="tag pinnacle">Vessel of Kulemak</span></h3>
+                    <p>After the quest, Tasgul and Vandroth drop a new Invitation in maps of <strong>area level 79 and up</strong> (Tier 15). Each time the Vessel dies you choose: end the fight, or let it come back stronger for better loot. Each encounter gives 3 Abyss Atlas points.</p>
+
+                    <h3>Good to know in 1.0</h3>
                     <ul>
-                        <li>All maps along the cracks contain <strong>abysses with special properties</strong>.</li>
-                        <li>Mapping along the cracks <strong>closes Atlas-scale abysses</strong>, granting points for the <strong>Abyss Atlas Tree</strong>.</li>
-                        <li>At the end of each Atlas Abyss is an <strong>Abyssal Depths</strong> with the boss fight for one of the <strong>three Abyssal factions</strong> — guaranteed boss access, no key RNG.</li>
+                        <li><strong>Abyss Omens</strong> now scale with item quantity, but their base chance is lower. Amanamu's Void no longer drops one every time.</li>
+                        <li>Abyss Omens don't drop below <strong>level 65</strong>.</li>
+                        <li>Desecrated Modifiers <strong>can't be fractured</strong>.</li>
+                        <li>Not every Rogue Exile near an Abyss turns Lichborn any more.</li>
                     </ul>
-
-                    <h3>What changed in 0.5</h3>
-                    <ul>
-                        <li>The <strong>Abyss Atlas Tree has been revamped</strong> with many new and changed nodes.</li>
-                        <li><strong>Kulemak's Invitation</strong> is now always allocated to the map owner.</li>
-                        <li><strong>Abyss Omens no longer drop below level 65.</strong></li>
-                    </ul>
-
-                    <h3>Pinnacle <span class="tag pinnacle">community name</span></h3>
-                    <p>Defeat all three Abyssal faction bosses to receive the key to the <strong>Well of Souls</strong>, which unlocks the final fight. The reveal-era pinnacle name "Vessel of Kulemak" has not yet surfaced in the 0.5 patch notes; the community label is preserved here for context.</p>
-
-                    <div class="callout tip">
-                        <span class="callout-label">Why this matters</span>
-                        Per the reveal: this structural pattern (quest → fixed Atlas location → tree → pinnacle key from sub-bosses) makes endgame leagues "much more friendly for new players" by giving obvious goals and a guided experience. It applies to <em>every</em> league mechanic, even the ones not getting major content drops.
-                    </div>
-
-                    <h3>Other note</h3>
-                    <p>The reveal stream described Abyss as the example for the "minor treatment" pattern. Mega-cracks and the pinnacle are the headline beats — no new crafting tree, no new currency, no new bosses beyond the three faction bosses + the pinnacle. The released 0.5 patch notes confirmed the Atlas-tree revamp, the Kulemak's Invitation change, and the Omen drop-level floor; the pinnacle name remains unconfirmed.</p>
                 </div>
             </section>
 
@@ -754,18 +753,19 @@
                 </div>
                 <div class="storyline-body">
                     <h3>Hub: <span class="tag hub">Caer Tarth</span> (West — the Wildwood)</h3>
-                    <p>First endgame Ritual summons <span class="tag npc">Aoife</span>, a lost spirit. Few words, a lot of pointing — she leads you west to <strong>Caer Tarth</strong>, where spirits take physical form. Aoife is bound by the <strong>King in the Mists</strong>; reclaim her body to free her, but you'll need an audience with the King. Completing maps along the way grants points for the revamped <strong>Ritual Atlas Passive Tree</strong>, and after each Ritual altar <strong>locusts point the way to the next altar</strong>.</p>
+                    <p>First endgame Ritual summons <span class="tag npc">Aoife</span>, a lost spirit. Few words, a lot of pointing — she leads you west to <strong>Caer Tarth</strong>, where spirits take physical form. Aoife is bound by the <strong>King in the Mists</strong>; reclaim her body to free her, but you'll need an audience with the King. Completing maps along the way grants points for the <strong>Ritual Atlas Passive Tree</strong>, and after each Ritual altar <strong>locusts point the way to the next altar</strong>.</p>
 
-                    <h3>Reworked Ritual mechanic</h3>
+                    <h3>How Ritual works</h3>
                     <ul>
                         <li>Each Ritual area still triggers — kill bound monsters, earn Tribute.</li>
                         <li><strong>Stacking encounters</strong> — every Ritual you do in the area <em>adds the previous Ritual's monsters</em> on top. Encounters get progressively brutal.</li>
-                        <li><strong>All items in the endgame Ritual reward screen are now Uniques or Omens</strong> — rewards just got significantly more valuable.</li>
+                        <li><strong>The endgame reward screen only holds uniques and Omens.</strong> Expensive items can be deferred: they come back cheaper.</li>
+                        <li>Four Omens are gone in 1.0: Chaotic Rarity, Chaotic Quantity, Chaotic Monsters and Chaotic Effectiveness.</li>
                     </ul>
 
                     <h3>The Audience &amp; the Effigy</h3>
-                    <p>Sacrifice unspent Tribute to the King to fill the audience bar. With enough Tribute, return to Caer Tarth and <em>divine his location</em> via the Nameless Shrine — kill him, take Aoife's body. That's when you learn the truth: Caer Tarth is built on top of an ancient prison, and the King's powers come from the <strong>Bodach</strong>, an ancient being of darkness whose escape is imminent.</p>
-                    <p>To enter the prison you must surrender your name to the Effigy via the new <strong>Rite of the Nameless</strong> mechanic.</p>
+                    <p>Offer unspent Tribute to the King until you get <strong>An Audience with the King</strong>. Keep it in your inventory: the <strong>Crux of Nothingness</strong> then shows up on the Atlas. Go there, kill him, take Aoife's body. That's when you learn the truth: Caer Tarth is built on top of an ancient prison, and the King's powers come from the <strong>Bodach</strong>, an ancient being of darkness whose escape is imminent.</p>
+                    <p>To enter the prison you must surrender your name to the Effigy in the <strong>Rite of the Nameless</strong>.</p>
 
                     <h3>The Rite — A 5-map Ritual chain</h3>
                     <ul>
@@ -776,23 +776,23 @@
                     </ul>
 
                     <h3>The Head of the King</h3>
-                    <p>Killing the King in the Mists drops <strong>The Head of the King</strong> — the key used at <strong>Caer Tarth</strong> to begin the Rite. After the chain, each completed Rite yields one element of the final pinnacle key.</p>
+                    <p>Killing the King in the Mists drops <strong>The Head of the King</strong> — the key used at <strong>Caer Tarth</strong> to begin the Rite. During the quest, each map of the Rite gives one piece of the Effigy.</p>
 
-                    <h3>New boss: <span class="tag boss">The Queen in the Mists</span></h3>
-                    <p>Available after allocating a specific Atlas-tree node. Drops three new corrupted Idols. Not the pinnacle — a side encounter inside the Ritual storyline.</p>
+                    <h3>Side boss: <span class="tag boss">The Queen in the Mists</span></h3>
+                    <p>Available after allocating a specific Atlas-tree node. Drops three corrupted Idols. Not the pinnacle — a side encounter inside the Ritual storyline.</p>
 
                     <h3>Pinnacle: <span class="tag pinnacle">the Bodach</span> (within the prison)</h3>
                     <p>Reached at the end of the 5-map Rite of the Nameless. Complete the Rite, return to Caer Tarth, transfer your name to the Effigy, don the Crown of the Nameless King, and enter the prison to fight <strong>the Bodach</strong> — the ancient being of darkness whose power the King in the Mists drew on.</p>
 
                     <h3>After the questline</h3>
-                    <p>Continue feeding Tribute on Atlas Rituals to gain repeat audiences. Each repeat lets you choose a new forest and start the Rite again — harder pinnacle, new uniques.</p>
+                    <p>Keep offering Tribute for more audiences; each one is another King fight, another Head and another Rite. Rite maps can give <strong>Call of the Shadows</strong>: five of them open the Bodach again. Each kill gives 3 Ritual Atlas points.</p>
 
-                    <h3>New Atlas-tree highlights</h3>
+                    <h3>Ritual tree highlights</h3>
                     <ul>
                         <li>Extend Rite duration — fight 6 map bosses at once instead of 5.</li>
                         <li>Maps during the Rite get <em>two reward mods</em> instead of one.</li>
                         <li>Rituals can spawn inside <strong>Summoning Circles</strong>, adding random bosses.</li>
-                        <li>New encounter type: <strong>Audience with the Queen</strong> — the King's bride sometimes appears.</li>
+                        <li><strong>Audience with the Queen</strong> — the King's bride sometimes appears.</li>
                     </ul>
                 </div>
             </section>
@@ -808,9 +808,9 @@
                 </div>
                 <div class="storyline-body">
                     <h3>Hub: <span class="tag hub">The Withered Willow</span> (South-West)</h3>
-                    <p>First Delirium encounter in the endgame finds <span class="tag npc">Elder Maddox</span> trapped in a Trickster trance. Free him; he sends you south-west to <strong>The Withered Willow</strong>, where the Raven Trickster first gained his power. Every map on the way features Delirium encounters.</p>
+                    <p>First Delirium encounter in the endgame finds <span class="tag npc">Elder Madox</span> trapped in a Trickster trance. Free him; he sends you south-west to <strong>The Withered Willow</strong>, where the Raven Trickster first gained his power. Every map on the way features Delirium encounters.</p>
 
-                    <h3>New Delirium mechanic — Depth bar</h3>
+                    <h3>The depth bar</h3>
                     <ul>
                         <li>A <strong>depth bar</strong> at the bottom of the screen shows how deep into the delirium you are. The fog visually leans toward "deeper".</li>
                         <li>Bar shows how long until the next Delirium ends, and previews the <em>special encounters</em> you'll hit.</li>
@@ -825,15 +825,16 @@
                     </ul>
 
                     <h3>Crafting — Liquid Emotions on Jewels</h3>
-                    <p>Liquid Emotions (the existing amulet-instil currency) now also <strong>add crafted mods to jewels</strong> — letting you force mods that are otherwise hard to roll.</p>
+                    <p>Besides instilling amulets, Liquid Emotions <strong>add crafted mods to jewels</strong> — letting you force mods that are otherwise hard to roll.</p>
                     <ul>
                         <li>Liquid Despair → critical hit chance.</li>
                         <li>Liquid Suffering → movement speed, area of effect.</li>
-                        <li>(Many more across the emotion set.)</li>
+                        <li>Concentrated Liquid Fear → critical damage bonus on every jewel (new in 1.0).</li>
+                        <li>(Many more across the emotion set. The <em>Ancient</em> versions can give something else.)</li>
                     </ul>
                     <div class="callout tip">
-                        <span class="callout-label">No more recipe guessing</span>
-                        Anoint recipes (e.g. <em>Grit + Paranoia + Grit → Killer Instinct</em>) are visible directly in the new Delirium hub's passive tree — hold <kbd>Alt</kbd> over a node to reveal which emotion combination produces it. No external wiki lookups needed.
+                        <span class="callout-label">Recipes in game</span>
+                        Anoint recipes (e.g. <em>Grit + Paranoia + Grit → Killer Instinct</em>) are visible directly in the Delirium hub's passive tree — hold <kbd>Alt</kbd> over a node to reveal which emotion combination produces it. No external wiki lookups needed.
                     </div>
 
                     <h3>Grand Mirrors → Trial of Madness → Simulacrum</h3>
@@ -841,19 +842,20 @@
                     <ul>
                         <li>The fruit fogs an entire region of the Atlas. Every map within gets harder as you push deeper.</li>
                         <li>Killing both duplicated map bosses unlocks the <strong>Trial of Madness</strong>: fog spreads from a chosen map containing a locked Simulacrum. The map is Delirious from 10%, raised by kills up to 200%; at 100% the Simulacrum unlocks.</li>
-                        <li><strong>Simulacrum is now a 7-wave encounter</strong> (changed in 0.5). Completing it grants the key to the new Delirium pinnacle boss.</li>
+                        <li><strong>The Simulacrum has 7 waves.</strong> Completing it gives a <strong>Raven's Reflection</strong>, the key to the pinnacle boss.</li>
+                        <li><strong>300 Simulacrum Splinters</strong> also make a Simulacrum. Since 1.0 the splinters drop while you fight, not at the end.</li>
                     </ul>
 
-                    <h3>New sub-area: Loathsome Mire</h3>
-                    <p>Drops two new Amulet base types granting two instilled notables at the cost of <strong>-1 suffix</strong> or <strong>-1 prefix</strong>. Useful as the foundation for instil-heavy build crafting.</p>
+                    <h3>Side area: Loathsome Mire</h3>
+                    <p>Drops two Amulet base types granting two instilled notables at the cost of <strong>-1 suffix</strong> or <strong>-1 prefix</strong>. Useful as the foundation for instil-heavy build crafting.</p>
 
                     <h3>Pinnacle: <span class="tag pinnacle">Tangmazu, the Raven Trickster</span></h3>
-                    <p>Accessed via the Simulacrum key after the Trial of Madness. <strong>Tangmazu, the Raven Trickster</strong> is the ancient Trickster God at the heart of the Hare and the Raven storyline.</p>
+                    <p>Place the Raven's Reflection in the mirror at the Withered Willow. <strong>Tangmazu, the Raven Trickster</strong> is the ancient Trickster God at the heart of the Hare and the Raven storyline. Every attempt uses up a Reflection, and each kill gives 3 Delirium Atlas points.</p>
 
                     <h3>After the questline</h3>
-                    <p>Grand Mirrors start appearing on the Atlas after Delirium encounters. Each gives a key to re-fight the pinnacle — harder version, drops <em>uniques exclusive to the post-quest fight</em>. <strong>Where you spread the fog matters</strong>: some <em>potent emotions</em> only drop from specific map bosses afflicted by the fog, and these craft mods you cannot get any other way (e.g. <em>Potent Liquid Melancholy</em> from human bosses → on-hit effects).</p>
+                    <p>Grand Mirrors start appearing on the Atlas after Delirium encounters. Use them to reach a new Simulacrum and fight the pinnacle again — a harder version that drops <em>uniques exclusive to the post-quest fight</em>. <strong>Where you spread the fog matters</strong>: some <em>potent emotions</em> only drop from specific map bosses afflicted by the fog, and these craft mods you cannot get any other way (e.g. <em>Potent Liquid Melancholy</em> from human bosses → on-hit effects).</p>
 
-                    <h3>New Atlas-tree highlights</h3>
+                    <h3>Delirium tree highlights</h3>
                     <ul>
                         <li>Pause Delirium briefly so you can push deeper.</li>
                         <li>Add new Mirror Shard variants.</li>
@@ -867,33 +869,31 @@
             <section class="storyline lg-vaal" id="fate-of-the-vaal">
                 <div class="storyline-header">
                     <div>
-                        <h2>Fate of the Vaal <span class="h2-sub">— now core campaign + endgame</span></h2>
-                        <div class="storyline-tagline">"The Vaal Temple was already in PoE 2 — 0.5 makes it core. Six Beacons in Act 3 and the Interludes; Atziri's Temple in Lira Vaal on the NE Atlas."</div>
+                        <h2>Fate of the Vaal <span class="h2-sub">— Atziri's Temple</span></h2>
+                        <div class="storyline-tagline">"Six Beacons in Act 3, then Atziri's Temple in Lira Vaal, in the north-east of the Atlas."</div>
                     </div>
-                    <span class="ordinal">Core revamp · Fate of the Vaal</span>
+                    <span class="ordinal">Fate of the Vaal</span>
                 </div>
                 <div class="storyline-body">
                     <h3>Hub: <span class="tag hub">Lira Vaal · Atziri's Temple</span> (North-East)</h3>
-                    <p>Fate of the Vaal has moved into the base game in 0.5.0 as a core campaign + endgame storyline. The endgame hub is <strong>Atziri's Temple in the city of Lira Vaal</strong>, on the <strong>north-east</strong> Atlas (not north, as the reveal originally placed it). Maps in Lira Vaal always have Energised Crystals and grant points for the <strong>Fate of the Vaal Atlas Passive Tree</strong>. Pinnacle is <span class="tag pinnacle">Atziri, Queen of the Vaal</span> in Atziri's Vault.</p>
+                    <p>The storyline starts in Act 3 and continues in the endgame. The endgame hub is <strong>Atziri's Temple in the city of Lira Vaal</strong>, in the <strong>north-east</strong> of the Atlas. Maps in Lira Vaal always have Energised Crystals and grant points for the <strong>Fate of the Vaal Atlas Passive Tree</strong>. Pinnacle is <span class="tag pinnacle">Atziri, Queen of the Vaal</span> in Atziri's Vault.</p>
 
                     <h3>Acquisition — Beacons, Ruins, Temple</h3>
                     <ul>
                         <li><strong>Act 3</strong> — 6 Ancient Beacons appear for the first time. Energise them to obtain Energised Crystals and open the portal to the Vaal Ruins.</li>
-                        <li><strong>Interludes</strong> — a second set of 6 Ancient Beacons continues the storyline. (The exact area name is not specified in the patch notes — the reveal referred to "Doryani's Contingency" but the mapping is unverified.)</li>
                         <li><strong>Endgame</strong> — Vaal Beacons can spawn in maps. <strong>Temple level = area level</strong> where the crystals were collected, so high-tier Temples require high-tier maps.</li>
-                        <li><strong>Dedicated Atlas region</strong> with guaranteed Vaal Beacon encounters in every map. Clearing it grants points for the new <strong>Temple Atlas Tree</strong>.</li>
+                        <li><strong>Dedicated Atlas region</strong> with guaranteed Vaal Beacon encounters in every map. Clearing it grants points for the <strong>Temple Atlas Tree</strong>.</li>
                         <li><strong>Temple Precursor Tablets</strong> — guarantee Vaal Beacons in your map for league focus.</li>
                     </ul>
 
                     <h3>Mechanic — Temple chaining</h3>
                     <ul>
                         <li>Build out a giant Vaal temple by <strong>chaining rooms together</strong>.</li>
-                        <li><strong>Starting room count increased</strong> in 0.5 — you reach Atziri faster.</li>
-                        <li><strong>It is no longer possible to prevent a room being deleted from the temple</strong> — the old "snake" strategy is removed.</li>
+                        <li><strong>You can't protect a room from being deleted</strong>, so the old "snake" layout no longer works.</li>
                         <li>Compounding difficulty and rewards as the layout expands — each room added makes the next harder and more valuable.</li>
                         <li>Room-based reward specialisation — the choice of which room to chain next steers what kind of rewards the temple emphasises.</li>
-                        <li><strong>Tier 4 rooms</strong> — newly added, unlocked via the Temple Atlas Tree. Encourages deeper specialisation and more interesting layouts.</li>
-                        <li><strong>Reward Rooms</strong> (Architect console) — new varieties added in addition to the existing ones, all with upgraded payouts.</li>
+                        <li><strong>Tier 4 rooms</strong> — unlocked via the Temple Atlas Tree. Encourages deeper specialisation and more interesting layouts.</li>
+                        <li><strong>Reward Rooms</strong> — chosen at the Architect's console.</li>
                         <li><strong>Body-parts room</strong> — grants <em>permanent character buffs</em>, but they're <strong>lost on death</strong>. Worth chasing only on characters that already die rarely; otherwise the upkeep cost exceeds the benefit.</li>
                     </ul>
 
@@ -902,30 +902,25 @@
                         <li><strong>Capstone item crafting</strong> — corruption and double-corruption pathways for finishing endgame items.</li>
                         <li><strong>Vaal-unique affix manipulation</strong> — modify the special affixes that only roll on Vaal uniques.</li>
                         <li><strong>Socket-related manipulation</strong> — socket extraction and rearrangement.</li>
-                        <li><strong>Vaal Infusers split into 4 named currencies</strong> (all require <strong>20%+ Quality</strong> on the target item):
+                        <li><strong>Four Vaal Infusers</strong> (all require <strong>20%+ Quality</strong> on the target item):
                             <ul style="margin: 0.2rem 0 0.2rem 1rem;">
                                 <li><strong>Vaal Armourer's Infuser</strong> — Armour.</li>
                                 <li><strong>Vaal Blacksmith's Infuser</strong> — Martial Weapons.</li>
                                 <li><strong>Vaal Arcanist's Infuser</strong> — Wands / Staves / Sceptres.</li>
                                 <li><strong>Vaal Catalysing Infuser</strong> — Jewellery.</li>
-                            </ul>
-                            <em>Any existing Vaal Infuser becomes a Vaal Armourer's Infuser (armour-only).</em></li>
+                            </ul></li>
                     </ul>
 
-                    <h3>Temple Atlas Tree — confirmed notable nodes</h3>
+                    <h3>Temple tree highlights</h3>
                     <ul>
-                        <li><strong>Transcendent Progress</strong> — Temple Rooms may now be upgraded to Tier 4. <em>(Keystone gating the new tier.)</em></li>
+                        <li><strong>Transcendent Progress</strong> — Temple Rooms can be upgraded to Tier 4.</li>
                         <li><strong>Efficient Arteries</strong> — 20% increased effect of Room Temple Modifiers from Rooms with 4 adjacent rooms. <em>(Rewards dense, hub-style layouts.)</em></li>
-                        <li><strong>Atziri's Assets</strong> — Atziri's Vault contains an additional reward. Choose 1 of: <strong>Vaal Unique Item</strong> / <em>(2 TBC at launch)</em>.</li>
+                        <li><strong>Atziri's Assets</strong> — Atziri's Vault contains an additional reward that you choose, such as a <strong>Vaal unique</strong>.</li>
                     </ul>
 
                     <div class="callout tip">
-                        <span class="callout-label">0.5 storage &amp; QoL</span>
-                        <ul style="margin: 0.4rem 0 0; padding-left: 1.1rem;">
-                            <li><strong>Default max 60 Energised Crystals</strong> and <strong>max 6 Medallions</strong> — the medallions that raised those caps are no longer necessary.</li>
-                            <li><strong>Medallion drop rates rebalanced</strong> — buffed at smaller Temple sizes, slightly nerfed at larger Temple sizes.</li>
-                            <li>Snake-style room preservation is gone (see mechanic bullets above).</li>
-                        </ul>
+                        <span class="callout-label">Limits</span>
+                        You can hold <strong>60 Energised Crystals</strong> and <strong>6 Medallions</strong>.
                     </div>
                 </div>
             </section>
@@ -935,56 +930,58 @@
             <section class="storyline lg-fortress" id="fortress">
                 <div class="storyline-header">
                     <div>
-                        <h2>Fortress <span class="h2-sub">— Origins of Divinity (also unlocks the Atlas tree)</span></h2>
+                        <h2>Fortress <span class="h2-sub">— Origins of Divinity (also fills the Atlas tree)</span></h2>
                         <div class="storyline-tagline">"The cataclysm of the beast invoked an ancient protocol — the world must be purged."</div>
                     </div>
                     <span class="ordinal">Storyline I · Fortress (Origins of Divinity)</span>
                 </div>
                 <div class="storyline-body">
                     <h3>The Fortress</h3>
-                    <p>The first time you visit a tower in the new Atlas, the earth shakes and a gigantic <span class="tag hub">Fortress</span> rises — a remnant of the precursor civilisation. The corruption from the cataclysm has triggered an <em>ancient protocol</em>: scour and purge the world.</p>
+                    <p>The first time you complete a Precursor Tower on the Atlas, the earth shakes and a gigantic <span class="tag hub">Fortress</span> rises — a remnant of the precursor civilisation. The corruption from the cataclysm has triggered an <em>ancient protocol</em>: scour and purge the world.</p>
                     <p>Your job is to enter the Fortress, activate its gates, gain the keys to its precursor weapons, and disarm them.</p>
 
+                    <h3>The route</h3>
+                    <ol class="step-list">
+                        <li><strong>Precursor Tower</strong>, then the <strong>Ancient Gateway</strong> — raises the Fortress and opens its maps.</li>
+                        <li><strong>Burning Monolith</strong> — gives the quest for the two Gateways.</li>
+                        <li><strong>Western Gateway</strong>, then the <strong>Western Enigma Chamber</strong> — <span class="tag boss">Count Geonor</span> drops the first quest Crisis Fragment.</li>
+                        <li><strong>Eastern Gateway</strong>, then the <strong>Eastern Enigma Chamber</strong> — <span class="tag boss">Doryani</span> drops the second.</li>
+                        <li><strong>Burning Monolith</strong> — the third fragment is already in the door, so you can fight the <span class="tag pinnacle">Arbiter of Ash</span>. You can retry this first fight as often as you need.</li>
+                        <li><strong>Patriarch Halls</strong> (Origin Spark) and <strong>Matriarch Halls</strong> (Origin Cradle) — one death loses the map.</li>
+                        <li><strong>Origin Tower</strong> — the <span class="tag pinnacle">Arbiter of Divinity</span>.</li>
+                    </ol>
+                    <p>The two Gateway bosses are the <strong>Precursor Refiner</strong> and the <strong>Precursor Separator</strong>. The Enigma Chambers always drop the same quest fragment, so use the lowest Waystone tier they accept.</p>
+
                     <h3>Inside the Fortress</h3>
-                    <p>The Fortress contains many sub-areas, each with unique mechanics or rewards:</p>
+                    <p>Besides the story maps, the Fortress has many optional maps with a twist of their own:</p>
                     <ul>
                         <li>A map where every rare is sealed inside an <strong>essence crystal</strong>.</li>
                         <li>A map where every monster pack is replaced with a <strong>strongbox</strong>.</li>
                         <li>A map where rares always flee after one kill, letting you chase them across the entire layout.</li>
                     </ul>
-                    <p>You must defeat the map boss of each Fortress map. <strong>Maps inside the Fortress grant one or more passive points for the Atlas Passive Tree — this entirely replaces the previous method of gaining Atlas points.</strong></p>
-
-                    <h3>Fortress structure (0.5 confirmed)</h3>
-                    <ul>
-                        <li><strong>3 Gateway maps</strong> — the <strong>Ancient Gateway</strong> (the entry) plus the <strong>Eastern</strong> and <strong>Western Gateways</strong>, powerful-boss maps that open the deeper layers and the second Atlas-tree section. The two gateway bosses are the <strong>Precursor Refiner</strong> and <strong>Precursor Separator</strong> <em>(names unverified)</em>.</li>
-                        <li><strong>Two Enigma Chambers</strong> (Eastern + Western) — their bosses drop the two <strong>Crisis Fragments</strong> that unlock the <span class="tag boss">Arbiter of Ash</span> at the Burning Monolith. The quest seeds one fragment for the first kill, so clearing both chambers is enough to start that fight.</li>
-                        <li><strong>Matriarch &amp; Patriarch Halls</strong> — the "2 Citadel maps" whose bosses drop the keys to the pinnacle (see <em>Origin Tower</em> below). They also appear out in the infinite Atlas, marked by paired <strong>orange beams</strong>, and require <strong>Tier 15</strong> waystones.</li>
-                        <li><strong>Precursor Towers</strong> sit on the Fortress edges and corners — mini-boss maps worth <strong>+4 Atlas points each</strong>. A pinnacle auto-complete clears a region's maps <em>except</em> its Precursor Towers, so run those by hand for the last points.</li>
-                        <li><strong>Point values:</strong> each Fortress map/boss = <strong>1</strong> Atlas point · each Precursor Tower = <strong>+4</strong> · a pinnacle kill = <strong>6+</strong> · a repeat Arbiter of Divinity kill auto-completes a whole region (often <strong>40+</strong> at once).</li>
-                        <li><strong>Arbiter of Ash and the Burning Monolith have been moved into the Fortress.</strong> Quest versions of the Crisis Fragments are the two Enigma Chambers above.</li>
-                        <li><strong>40+ Ancient Modifiers</strong> can appear on any map outside the Fortress; many Fortress maps have Ancient Modifiers built in.</li>
-                    </ul>
-
-                    <h3>Pinnacle: <span class="tag pinnacle">Arbiter of Divinity</span></h3>
-                    <p>At the centre of the Fortress sits the new top boss of Path of Exile 2 — the <strong>Arbiter of Divinity</strong>. The <em>Arbiter of Ash is no longer the apex</em>; it has been moved inside the Fortress as a quest boss alongside the Burning Monolith.</p>
-
-                    <h3>Origin Tower — the pinnacle keys</h3>
-                    <p>The Arbiter of Divinity waits atop the <strong>Origin Tower</strong> at the Fortress centre. To open the fight you need an <strong>Origin Core</strong>, made by combining the <strong>Origin Cradle</strong> and <strong>Origin Spark</strong> at the <strong>Precursor Reactor</strong>, inside the <strong>Origin Engine</strong> at the tower's base. The Cradle and Spark drop from the bosses in the <strong>Matriarch and Patriarch Halls</strong>. <strong>Don't sell either key</strong> — they're your re-entry items; in trade leagues you can also buy a Cradle + Spark (or a finished Origin Core) on the Currency Exchange. On each kill, activating a perimeter <strong>Tower Relay</strong> auto-completes one Fortress region.</p>
-
                     <div class="callout tip">
-                        <span class="callout-label">Skip-route option</span>
-                        Maps in the Fortress can be alternatively completed by <strong>killing the Arbiter of Divinity 5 times</strong>. Race out into the infinite Atlas and collect later; each re-kill activates one section of the Fortress, auto-completing the maps you skipped.
+                        <span class="callout-label">Which maps give points</span>
+                        Core Atlas points come only from Fortress maps <strong>with an icon</strong> and from quest objectives. The map's tooltip shows how many. There are far more points than the 75 you need, so most of these maps are optional and can wait.
                     </div>
 
+                    <h3>Origin Tower — the pinnacle keys</h3>
+                    <p>The <strong>Arbiter of Divinity</strong> is the top boss of Path of Exile 2, waiting on the <strong>Origin Tower</strong> at the Fortress centre. To open the fight you need an <strong>Origin Core</strong>, made from the <strong>Origin Cradle</strong> and <strong>Origin Spark</strong> at the <strong>Precursor Reactor</strong>, inside the <strong>Origin Engine</strong> at the tower's base. <strong>Don't sell either key</strong> before your first kill. In trade leagues you can also buy a Cradle + Spark (or a finished Origin Core) on the Currency Exchange.</p>
+
+                    <h3 id="citadels">Citadels — more Arbiter of Ash fights</h3>
+                    <p>After the Fortress story, three Citadels can be found out on the Atlas. Each needs a <strong>Tier 15 Waystone</strong> or higher, and its boss always drops one Crisis Fragment. Put one of each into the Burning Monolith to fight the Arbiter of Ash again.</p>
+                    <ul>
+                        <li><strong>Iron Citadel</strong> (blue beam) — <span class="tag boss">Count Geonor</span> → Ancient Crisis Fragment.</li>
+                        <li><strong>Copper Citadel</strong> (orange beam, tents around it) — <span class="tag boss">Jamanra</span> → Faded Crisis Fragment.</li>
+                        <li><strong>Stone Citadel</strong> (red beam) — <span class="tag boss">Doryani</span> → Weathered Crisis Fragment.</li>
+                    </ul>
+                    <p>To find them, go in one straight line and complete every Precursor Tower you pass: towers reveal the beams. For extra fragments, only the <strong>Waystone drop chance on the Waystone itself</strong> helps; the "increased Waystones found" modifier on tablets no longer does. The same goes for the Origin Cradle and Origin Spark.</p>
+
                     <h3>Site of the Chosen <span class="tag hub">behind the Origin Tower</span></h3>
-                    <p>Past the Arbiter of Divinity lies the <strong>Site of the Chosen</strong>. Once per league, a single <strong>level-100</strong> player can sacrifice — permanently delete — their character to become that league's <strong>Martyr of the First Edict</strong>. Once a Martyr is recorded, <em>every other player in the league</em> can visit the Site and claim a permanent <strong>+1 character Passive Skill Point</strong> from the Mote of Power.</p>
-                    <p style="font-size: 0.71875rem; color: var(--text-muted); font-style: italic;">Corroborated by Maxroll and Mobalytics; the +1 passive is league-wide and unlocks for everyone the moment any one player makes the sacrifice.</p>
+                    <p>Past the Arbiter of Divinity lies the <strong>Site of the Chosen</strong>. Once per league, a single <strong>level-100</strong> player can sacrifice — permanently delete — their character to become that league's <strong>Martyr of the First Edict</strong>. After that, <em>every other player in the league</em> can visit the Site and claim a permanent <strong>+1 character Passive Skill Point</strong> from the Mote of Power.</p>
+                    <p>In the softcore trade version of the 1.0 league this has already happened, so you can collect the point there. Other versions, such as hardcore, need a Martyr of their own.</p>
 
-                    <h3>The Atlas Passive Tree (300+ nodes)</h3>
-                    <p>The Atlas Passive Tree has been significantly expanded — <strong>over 300 nodes</strong> (sources disagree on the exact total). Points come exclusively from maps inside the Fortress. See the <a href="#atlas-tree">New Atlas Tree section</a> for full detail on the fully-allocatable, no-respec model.</p>
-
-                    <h3>Quest hand-in: <span class="tag boss">Arbiter of Ash</span> (now inside the Fortress)</h3>
-                    <p>Every endgame boss is now reachable through a questline. To fight Arbiter of Ash for the first time you no longer need lucky key drops; the keys are at fixed locations inside the Fortress and the quest tells you where. Across the whole endgame there are now <strong>two versions of every pinnacle boss</strong> — a deterministic <strong>Quest version</strong> reached through the storyline and a tougher <strong>Infinite Farm version</strong> — and the old <strong>Primary, Secondary, and Tertiary Calamity Fragments can no longer be obtained</strong>.</p>
+                    <h3>Quest bosses and repeat bosses</h3>
+                    <p>Every endgame boss can be reached through a questline. The first fight uses quest keys from fixed places, so you don't depend on lucky drops. Most bosses have an easier <strong>quest version</strong> and a tougher one you can farm afterwards.</p>
                 </div>
             </section>
 
@@ -993,58 +990,93 @@
                 <div class="storyline-header">
                     <div>
                         <h2>Masters of the Atlas</h2>
-                        <div class="storyline-tagline">"Ascendancy-style endgame progression — three masters, hot-swap before each map."</div>
+                        <div class="storyline-tagline">"Three masters, twelve options each — swap before every map, for free."</div>
                     </div>
                     <span class="ordinal">Atlas System · Three Masters</span>
                 </div>
                 <div class="storyline-body">
-                    <p>Atlas Masters are ascendancy-style endgame progression. Each master has <strong>12 nodes; 4 selectable at once</strong>, selection changeable any time. <strong>All three masters can be allocated simultaneously</strong>, with a quick-select to switch the active master before a map. Rows of 3 nodes unlock by performing missions.</p>
-
-                    <p>Unlike PoE 1, masters are not random map encounters — each is a permanent, Ascendancy-style tree that you unlock with a short intro quest at its Atlas location, then select from the side of the Atlas screen. All three first appear close to the Ziggurat; the per-master cards below give where to find each, how to unlock it, and what it does.</p>
+                    <p>Each master has a board of <strong>12 options in four rows of three</strong>. Every step of a master's questline gives a point and opens the next row, so a finished board has <strong>4 options active</strong>. Only <strong>one master at a time</strong> works on your maps, but you can switch master and options for free before each map.</p>
+                    <p>Do them in this order: <strong>Hilda</strong> first (quick, and close to the start), <strong>Doryani's</strong> first point when you pass a Corrupted Nexus, <strong>Jado</strong> last.</p>
 
                     <div class="card-grid">
                         <div class="card">
-                            <h4>Jado</h4>
-                            <div class="role">Order of the Djinn · artifact recovery</div>
-                            <div class="master-meta">
-                                <div class="master-meta-row"><span class="k">Where</span>The <strong>Sealed Vault</strong> — NE, just above the Abyss cracks.</div>
-                                <div class="master-meta-row"><span class="k">Unlock</span>Recover the artifacts at the Sealed Vault (a short intro quest).</div>
-                                <div class="master-meta-row"><span class="k">Does</span>Investigate strange Atlas occurrences and recover artifacts; the unique-item master.</div>
-                            </div>
-                            <p><strong>Lvl 1 picks:</strong> massive rare/unique chest chance, all map bosses drop +1 unique, or corrupted waystones get an extra modifier (cost: sent to a totally unknown location).</p>
-                            <p>Also: more unique items, more unique strongboxes, more unique <em>content</em> (e.g. anomaly maps), and a new unique strongbox that grants <strong>reliquary keys</strong> for still more uniques. Best for Exceptional Items and Lineage Supports.</p>
-                        </div>
-                        <div class="card">
                             <h4>Hilda</h4>
-                            <div class="role">Monster Hunters Guild · assassinations</div>
+                            <div class="role">Hilda's Hunting · monsters and bosses</div>
                             <div class="master-meta">
-                                <div class="master-meta-row"><span class="k">Where</span><strong>Hilda's Campsite</strong> — SW, by the Withered Willow (the Delirium hub).</div>
-                                <div class="master-meta-row"><span class="k">Unlock</span>Hunt and defeat the <strong>Great Beast</strong> she marks for you.</div>
-                                <div class="master-meta-row"><span class="k">Does</span>Kill specific deadly creatures and harvest parts; the boss-killing master.</div>
+                                <div class="master-meta-row"><span class="k">Where</span><strong>Hilda's Campsite</strong> — just south-west of the start.</div>
+                                <div class="master-meta-row"><span class="k">Unlock</span>Kill <strong>4 Great Beasts</strong>. The 2nd needs a Tier 5 Waystone, the 3rd Tier 10, the 4th Tier 15.</div>
+                                <div class="master-meta-row"><span class="k">Does</span>More rares, more bosses, stronger tablets.</div>
                             </div>
-                            <p><strong>Sample picks:</strong> 25% chance to upgrade map bosses to powerful versions; Azmerian spirits skip rares and target unique bosses instead; pinnacles get one attempt only but always drop two uniques.</p>
-                            <p><strong>Boss-farming combo:</strong> cut open Pinnacle bosses for a chance at another unique; release Azmeri wisps from unique monsters on death; add a <strong>second unique boss</strong> to maps; and make bosses already modified by other mechanics even stronger and more rewarding — stacked together this is the boss-killing master.</p>
+                            <p><strong>Options worth knowing:</strong></p>
+                            <ul>
+                                <li><em>Mighty Prey</em> — 25% chance to turn map bosses into Powerful ones.</li>
+                                <li><em>Breeding Season</em> — 15% increased rare monsters, with more modifiers.</li>
+                                <li><em>Ancient Inscriptions</em> — tablets are 8% stronger for each different tablet type in the map.</li>
+                                <li><em>Patient Battue</em> — 25% chance that a rare is replaced by an extra map boss.</li>
+                                <li><em>Gutting and Skinning</em> — 5% chance of an extra unique from pinnacle bosses.</li>
+                            </ul>
+                            <p>Best for league start and for climbing Waystone tiers.</p>
                         </div>
                         <div class="card">
                             <h4>Doryani</h4>
-                            <div class="role">Doryani's Science · corruption-nexus specialist</div>
+                            <div class="role">Doryani's Science · corruption and the map itself</div>
                             <div class="master-meta">
-                                <div class="master-meta-row"><span class="k">Where</span>His first <strong>Corruption Nexus</strong> — SE of the start.</div>
-                                <div class="master-meta-row"><span class="k">Unlock</span>Clear the corruption nexus.</div>
-                                <div class="master-meta-row"><span class="k">Does</span>Reshape the Atlas and juice maps; the exploration/terraforming master.</div>
+                                <div class="master-meta-row"><span class="k">Where</span>The <strong>Corrupted Nexuses</strong>, in the red, root-covered areas of the Atlas.</div>
+                                <div class="master-meta-row"><span class="k">Unlock</span>Cleanse <strong>three Corrupted Nexuses</strong>, then kill the <strong>Immured Fury</strong>. It now has a minimap icon.</div>
+                                <div class="master-meta-row"><span class="k">Does</span>An extra revive, stronger Waystones, more Citadels.</div>
                             </div>
-                            <p><strong>Signature picks:</strong></p>
+                            <p><strong>Options worth knowing:</strong></p>
                             <ul>
-                                <li><em>Terraform</em> — after each map, convert the Atlas from one biome to another; combine with biome-targeted tree nodes to funnel specific content.</li>
-                                <li><em>Waygate / laylines</em> — opens new precursor laylines after running maps, letting you skip ahead and travel fast (excellent for hunting Citadels).</li>
-                                <li><em>Strongbox Constructions</em> — adds a button to strongboxes to destroy them and spawn a rare <strong>construct</strong>; each box mod becomes a mod on the construct, so crafting the box first builds a juiced rare monster.</li>
-                                <li>Simple modifiers: an extra <strong>Revive</strong> per map; all maps <strong>Irradiated</strong> (+map level).</li>
+                                <li><em>Stitch the Flesh</em> — one extra revive in every map, up to 6 in total.</li>
+                                <li><em>Archaic Corruption</em> — Essence monsters are corrupted, and you get a 13% chance to corrupt an Essence a second time.</li>
+                                <li><em>Improved Calibration</em> — 25% stronger prefixes or suffixes on your Waystones.</li>
+                                <li><em>Hidden Patterns</em> — 10% chance to open nearby maps when you finish one.</li>
+                                <li><em>Head of the Snake</em> — 25% chance of an extra unique from pinnacle bosses, but <strong>no revives</strong> in those fights. Powerful bosses can reveal a nearby Citadel.</li>
+                                <li><em>Dam the River</em> — spirits only possess monsters at full strength; they can influence rares.</li>
                             </ul>
+                            <p>Take the first point early for the revive; the full board suits boss and Citadel farming.</p>
+                        </div>
+                        <div class="card">
+                            <h4>Jado</h4>
+                            <div class="role">Jado's Spycraft · uniques and Strongboxes</div>
+                            <div class="master-meta">
+                                <div class="master-meta-row"><span class="k">Where</span>The <strong>Sealed Vault</strong>, near the start.</div>
+                                <div class="master-meta-row"><span class="k">Unlock</span>Complete four maps: <strong>Sealed Vault</strong>, <strong>Jade Isles</strong>, <strong>Sacred Reservoir</strong> and <strong>Derelict Mansion</strong>. One death loses the map.</div>
+                                <div class="master-meta-row"><span class="k">Does</span>Extra uniques, Strongboxes, Exceptional Items and Lineage Supports.</div>
+                            </div>
+                            <p><strong>Options worth knowing:</strong></p>
+                            <ul>
+                                <li><em>In The Wrong Hands</em> — Powerful Map Bosses drop one more unique.</li>
+                                <li><em>Trove Seekers</em> — 100% increased rare chests, and Strongboxes are unique more often.</li>
+                                <li><em>Stolen Relics</em> — unique Strongboxes can drop a Twilight Reliquary Key.</li>
+                                <li><em>Keen Appraisal</em> — 50% increased Exceptional Items.</li>
+                                <li><em>Untold Histories</em> — 35% increased chance of Lineage Supports, but pinnacle bosses take 35% less damage.</li>
+                                <li><em>Secrets of the Azmeri</em> — killing a possessed monster gives you its spirit for a short time. New in 1.0; it replaces Eastern Knowledge.</li>
+                            </ul>
+                            <p>Leave this one for a character that handles hard bosses without dying.</p>
                         </div>
                     </div>
+                </div>
+            </section>
 
-                    <h3>The hot-swap UI</h3>
-                    <p>Each unlocked master appears on the side of the Atlas screen. Click whichever one you want active, run the map, all of <em>that master's</em> selected bonuses turn on. Multiple strategies, instant pick.</p>
+            <!-- LEAGUE: CONQUERORS OF WRAECLAST (remove when the league ends) -->
+            <section class="storyline lg-meta" id="conquerors">
+                <div class="storyline-header">
+                    <div>
+                        <h2>Conquerors of Wraeclast <span class="h2-sub">— current league only</span></h2>
+                        <div class="storyline-tagline">"Build a stronghold, send out your commanders, take the castles."</div>
+                    </div>
+                    <span class="ordinal">League · 1.0</span>
+                </div>
+                <div class="storyline-body">
+                    <p>In the current league, <span class="tag npc">Varric</span>'s army follows you into the endgame. This is separate from the Atlas tree, and you can leave it alone if you only want to map.</p>
+                    <ul>
+                        <li><strong>Stronghold.</strong> Choose the Ezomyte, Maraketh or Karui faction and build up its fortress. Buildings cost supplies from the caches in your maps; troops cost gold. Patch 1.0.0c halved the gold cost of troops in the endgame.</li>
+                        <li><strong>Commanders.</strong> Give up to three commanders troops and Waystones, and they run maps for you in real time. Keep your spare low-tier Waystones for them.</li>
+                        <li><strong>Castles.</strong> Their treasury rooms can hold a new crafting material that swaps unwanted modifiers for random fractured ones.</li>
+                        <li><strong>Storyline, then faction war.</strong> First you stop the Blood Lord's awakening and face <span class="tag boss">Sevira</span>. After that you join everyone in your faction to fight over more than 100 castles.</li>
+                    </ul>
+                    <p>More about the league: <a href="poe2_league_guide.html">League page</a>.</p>
                 </div>
             </section>
 
@@ -1052,32 +1084,45 @@
             <section class="storyline lg-meta" id="atlas-tree">
                 <div class="storyline-header">
                     <div>
-                        <h2>The New Atlas Tree</h2>
-                        <div class="storyline-tagline">"Yes — this whole tree can be yours."</div>
+                        <h2>The Atlas Tree</h2>
+                        <div class="storyline-tagline">"75 points, and all of it can be yours."</div>
                     </div>
                     <span class="ordinal">System</span>
                 </div>
                 <div class="storyline-body">
-                    <h3>300+ nodes — fully allocatable</h3>
-                    <p>The Atlas Passive Tree has been significantly expanded — <strong>over 300 nodes</strong> (community sources quote different exact totals). You earn points from every Fortress map and every storyline questline. After completing all Fortress maps you can <strong>allocate the entire tree</strong> — so there is no respec; <strong>multi-choice nodes can be switched between options at any time</strong>. This unlocks design space that wasn''t possible when nodes had to be respec''d in/out per map type.</p>
-
-                    <h3>How the tree unlocks</h3>
-                    <p>The tree opens in three sections, gated by Fortress progress <em>and</em> area level: <strong>Section 1</strong> is available immediately and applies in all waystone areas; <strong>Section 2</strong> unlocks after the Eastern/Western Gateways and an Arbiter of Ash kill, applying at <strong>Area Level 70+</strong>; <strong>Section 3</strong> unlocks after the Enigma Chamber bosses, applying at <strong>Area Level 75+</strong> (i.e. Tier 11 maps); the final top points open after the Arbiter of Divinity.</p>
+                    <h3>75 points — the whole tree</h3>
+                    <p>1.0 rebuilt the core Atlas tree. It's much smaller than before: <strong>75 points</strong> fill all of it, and every point is a strong node. Most players finish it around their first Arbiter of Divinity kill.</p>
                     <ul>
-                        <li>Points come from <strong>maps inside the Fortress</strong> — this entirely replaces the previous method of gaining Atlas points.</li>
-                        <li>The Atlas has been <strong>reset</strong>; existing tablets/waystones still work, but Atlas-tree points now require progressing the Origins of Divinity storyline.</li>
-                    </ul>
-                    <ul>
-                        <li>Example: a node giving cities a chance to be invaded by another faction, with two faction leaders → two Crisis Fragments. Useless on non-city maps in the old tree (would need to spec out), now just a passive bonus.</li>
-                        <li>Example: a node where rogue exiles flee to an adjacent map after being engaged, then return with upgraded gear and a grudge.</li>
-                        <li>Example: Azmeri spirits possess strongboxes — regular monsters out of the box are touched, all rares possessed, huge loot potential.</li>
+                        <li><strong>Where points come from:</strong> Fortress maps with an icon and quest objectives. Other maps on the Atlas don't give core points.</li>
+                        <li><strong>No refunds, no worries:</strong> you can't take a point back, but you end up with every node anyway. Only the order matters.</li>
+                        <li><strong>Choice nodes</strong> let you pick one of several bonuses, and you can switch that pick later. Some of the nodes that make maps harder are now choices, so you can leave that difficulty out.</li>
+                        <li><strong>League trees are separate.</strong> Breach, Delirium, Ritual, Expedition, Abyss and the Temple each have their own tree with their own points.</li>
                     </ul>
 
-                    <h3>MultiChoice nodes</h3>
-                    <p>Build identity is preserved through <strong>MultiChoice</strong> nodes. Everyone gets the node; you pick which bonus is active. Examples:</p>
+                    <h3>When nodes open</h3>
+                    <p>Many nodes stay locked until you reach a point in the Fortress story:</p>
                     <ul>
-                        <li>Boss maps contain extra essences <em>or</em> summoning circles <em>or</em> rogue exiles.</li>
-                        <li>Shrines instead given to the map boss (harder fight, special loot) <em>or</em> shrine buff before entering boss arenas (easier fight).</li>
+                        <li><strong>From the start:</strong> the three Eons notables, plus Essence, Shrine, Strongbox, Rogue Exile and Summoning Circle nodes.</li>
+                        <li><strong>After a Gateway:</strong> Mutating Monsters, Adaptive Biology and others. These work from <strong>area level 70</strong> (Tier 6).</li>
+                        <li><strong>After an Enigma Chamber:</strong> a handful of nodes for maps with Powerful bosses.</li>
+                        <li><strong>After the Arbiter of Ash:</strong> biome, city and Precursor nodes. These work from <strong>area level 75</strong> (Tier 11).</li>
+                        <li><strong>After each Hall:</strong> Patriarch's Power and Matriarch's Power.</li>
+                    </ul>
+
+                    <h3>What to take first</h3>
+                    <ol class="step-list">
+                        <li><strong>The three Eons notables</strong> (Domination, Contamination, Escalation) — more Waystones from map bosses; the first two also let <strong>Overseer</strong> and <strong>Irradiated</strong> tablets drop.</li>
+                        <li><strong>Fellow Outcasts</strong> and <strong>Serle's Legacy</strong> — Rogue Exiles can drop a Waystone, and Summoning Circles can make a nearby boss Powerful.</li>
+                        <li><strong>Mutating Monsters</strong> and <strong>Adaptive Biology</strong> after a Gateway — better rares, more tablets, more Waystones. Keep two points ready.</li>
+                        <li><strong>Spires of the Precursors</strong> and <strong>Precursor Influence</strong> after the Arbiter of Ash — towers reveal more of the Atlas and improve the maps around them.</li>
+                        <li><strong>Environment of the Exceptional</strong> and <strong>Divine Power</strong> — stronger, rare tablets.</li>
+                    </ol>
+
+                    <h3>Choice nodes</h3>
+                    <ul>
+                        <li><strong>The Journey Ahead:</strong> bigger packs, more effective monsters, <em>or</em> more item rarity. Pack size is the usual pick.</li>
+                        <li><strong>Overlord's Domain:</strong> maps with a Powerful boss get an extra Essence, Summoning Circle <em>or</em> Rogue Exile.</li>
+                        <li><strong>Fabled Showdown:</strong> shrine buffs for you in the boss arena (easier) <em>or</em> for the boss (harder, better reward).</li>
                     </ul>
                 </div>
             </section>
@@ -1096,22 +1141,18 @@
                     <p><em>"The Atlas now has fixed points of interest at specific locations. All league mechanics on the Atlas now have quests that introduce the mechanic and guide you through its various stages up to the Pinnacle Boss."</em></p>
                     <p style="color: var(--text-muted); font-size: 0.71875rem; font-style: italic;">For <em>where</em> each hub sits, see the compass map at the top of this page. This section covers the systems behind those locations rather than repeating the positioning.</p>
 
-                    <h3>Atlas QoL &amp; system changes (0.5)</h3>
+                    <h3>Good to know</h3>
                     <ul>
-                        <li>Atlas map <strong>search</strong> support; you can <strong>zoom out</strong> slightly further.</li>
-                        <li><strong>30 new endgame map areas.</strong></li>
-                        <li>Tablets of the same type can be <strong>used together</strong> to increase league content. Each empty tablet slot contributes random non-tablet content; tablets can''t be used on maps that can''t have extra content; league-specific tablets no longer drop from non-Map areas.</li>
-                        <li><strong>Waystones must now be identified</strong> to activate in the Map Device; Orbs of Chance can be used on Tablets.</li>
-                        <li>Some items/content require Atlas-passive specialisation: <strong>Exceptional Items, Fracturing Orbs, Basic and Overseer precursor tablets</strong>.</li>
-                        <li>Base chances for Essences, Azmeri Spirits, Shrines, Strongboxes, Summoning Circles and Rogue Exiles in maps were <strong>lowered</strong> (the Atlas tree now grants larger increases instead).</li>
-                        <li>New <strong>Monster Rarity</strong> stat; content-indicator size increased.</li>
+                        <li><strong>Ten new maps</strong> with Act V bosses arrived with 1.0.0c (17 December): Cabaret, Cloister, Colony, Domicile, Ghetto, Mausoleum, Mezzanine, Plaza, Septic and Wharf. More Act V and VI monsters now appear in maps too.</li>
+                        <li><strong>Ancient Modifiers</strong> can appear on maps outside the Fortress, but no longer in City biomes.</li>
+                        <li>Tablets of the same type can be <strong>used together</strong> to increase league content. Each empty tablet slot contributes random non-tablet content; tablets can't be used on maps that can't have extra content; league-specific tablets no longer drop from non-Map areas.</li>
+                        <li><strong>Waystones must be identified</strong> before they work in the Map Device, and show the monster level of the map. Orbs of Chance can be used on Tablets.</li>
+                        <li><strong>Exceptional Items</strong> and the <strong>Overseer</strong> and <strong>Irradiated</strong> tablets only drop once you have their <a href="#atlas-tree">Atlas tree</a> nodes.</li>
+                        <li>Essences, Azmeri Spirits, Shrines, Strongboxes, Summoning Circles and Rogue Exiles are fairly rare in maps until you take their Atlas tree nodes.</li>
                     </ul>
 
-                    <h3>League content has homes too</h3>
-                    <p>This applies even to the leagues that didn''t get full overhauls. Example: <strong>Abyss</strong> — first endgame encounter gives you a quest east, where mega abyss cracks lead away from the Well of Souls. Map along the cracks, close Atlas-scale abysses for tree points, fight the three Abyssal faction bosses, and after all three you get the key to the Abyss pinnacle (name unverified — see <a href="#abyss">§Abyss</a>).</p>
-
                     <h3>Wilderness map mechanics</h3>
-                    <p>Maps in the wilderness can spawn with new mechanics — examples:</p>
+                    <p>Maps in the wilderness can have their own mechanics — examples:</p>
                     <ul>
                         <li><strong>Rogue exile hunting ground</strong> — multiple rogue exiles hunting rare beasts; walk in mid-fight and clean up both sides.</li>
                         <li><strong>Champions map</strong> — all natural inhabitants become magic monsters.</li>
@@ -1135,17 +1176,17 @@
                 <div class="storyline-body">
                     <h3>Runic Ward (defensive)</h3>
                     <ul>
-                        <li><strong>New defence layer.</strong> Runic Ward kicks in once you reach 1 life and lets you keep surviving while it takes damage; it <strong>regenerates independently of life</strong>.</li>
-                        <li>Added to armour via <strong>Verisium Runeforging</strong> — unlocked in <strong>Act 1</strong> by Farrow (not Act 4; the Act 4 unlock is Ancient Runes).</li>
+                        <li><strong>Extra defence layer.</strong> Runic Ward kicks in once you reach 1 life and lets you keep surviving while it takes damage; it <strong>regenerates independently of life</strong>.</li>
+                        <li>Added to armour via <strong>Verisium Runeforging</strong> — unlocked by <a href="poe2_act4_guide.html">The Runeseeker</a>, Farrow's quest in <strong>Act 4</strong>.</li>
                         <li>Armour <strong>below level 55</strong> gains Runic Ward with no downside.</li>
                         <li>Armour <strong>above level 55</strong> trades some regular defences for Runic Ward.</li>
-                        <li>Your maximum Runic Ward now adds to your starting <strong>Honour</strong> when beginning a Trial of the Sekhemas.</li>
-                        <li>The <strong>"Defences"</strong> keyword now explicitly means Armour / Evasion / Energy Shield only — Runic Ward is separate.</li>
+                        <li>Trial of the Sekhemas: your maximum Runic Ward adds to your starting <strong>Honour</strong>, but since 1.0 damage to your Ward <strong>costs Honour</strong> too.</li>
+                        <li>The <strong>"Defences"</strong> keyword means Armour / Evasion / Energy Shield only — Runic Ward is separate.</li>
                         <li>Every armour piece in the game is forge-eligible, including uniques — some are strict upgrades, some sacrifice defenses for much larger ward, some add entirely new modifiers to uniques.</li>
                     </ul>
 
                     <h3>Runic Ward (offensive)</h3>
-                    <p>Ward also fuels new <strong>Kalguuran skills</strong> via Runes of Power — unlocked through remnant crafting in the campaign.</p>
+                    <p>Ward also fuels <strong>Kalguuran skills</strong> via Runes of Power — unlocked through remnant crafting in the campaign.</p>
                     <ul>
                         <li><em>Triskelion Cascade</em> — your next spell triggers multiple times in a triskelion pattern. Works with Ice Nova, Comet, anything castable.</li>
                         <li><em>Frostflame Nova</em> — converts ignites into Frostfire, simultaneously burning + building freeze.</li>
@@ -1154,7 +1195,7 @@
                     </ul>
                     <p>These skills <strong>spend Runic Ward instead of mana</strong>, have no colour requirement, no attribute requirement, and don't care about your weapon. Designed to interact with mechanics that span all classes.</p>
 
-                    <h4>More Kalguuran skills (dedicated reveal)</h4>
+                    <h4>More Kalguuran skills</h4>
                     <ul>
                         <li><em>Bitter Dead</em> — spends Ward to raise chilling volatile orbs; the cores seek enemies and explode, dealing damage and leaving a rune that deals cold damage over time.</li>
                         <li><em>Detonate Living</em> — enemies hit while under the Cull threshold immediately explode (detonate the living, not corpses).</li>
@@ -1173,7 +1214,7 @@
 
                     <h3>Crafting overlap into endgame</h3>
                     <ul>
-                        <li>100+ new runes, plus meta-crafting runes that unlock new mod pools.</li>
+                        <li>100+ runes, plus meta-crafting runes that unlock extra mod pools.</li>
                         <li><em>Elemental conversion rune</em> — converts existing weapon mods from one element to another (combine all three element mods → mono-element with massive damage).</li>
                         <li><em>Rune of Chronomancy</em> (boots) — unlocks time-related mods like cooldown speed and skill effect duration.</li>
                         <li><strong>Rune-forge unique weapons</strong> at the Verisium Anvil (unlocked by the Runeseeker quest in Act 4) — many low-level uniques become endgame viable. Every Kalguuran unique is forge-eligible. <em>Serle's Grit</em> example: rune-forge for one of several different outcomes.</li>
@@ -1185,7 +1226,7 @@
             <section class="storyline lg-meta" id="qol">
                 <div class="storyline-header">
                     <div>
-                        <h2>QoL &amp; New Tools</h2>
+                        <h2>QoL &amp; Tools</h2>
                         <div class="storyline-tagline">"All the small things."</div>
                     </div>
                     <span class="ordinal">System</span>
@@ -1196,21 +1237,21 @@
                     <p>Search matches more than map names — you can also find <strong>biomes, bosses, and specific mods</strong>. This pairs with tablets: e.g. holding an Essence tablet, type <em>essence</em> to locate a map that boosts Essences (such as one giving Essence packs two rares each), then run the tablet there.</p>
 
                     <h3>In-client build guide system</h3>
-                    <p>Community creators can now publish a standardised <strong>.build file</strong>. Once downloaded, builds appear in the in-game client. Selecting one shows passives to allocate, ascendancy points, gems and supports to take, uniques per slot or slot-notes for what kind of item to find. Creators can attach contextual notes anywhere and provide level-range recommendations so the build evolves as you level.</p>
+                    <p>Community creators can publish a standardised <strong>.build file</strong>. Once downloaded, builds appear in the in-game client. Selecting one shows passives to allocate, ascendancy points, gems and supports to take, uniques per slot or slot-notes for what kind of item to find. Creators can attach contextual notes anywhere and provide level-range recommendations so the build evolves as you level.</p>
 
                     <h3>Trade price-check</h3>
                     <p><strong>Shift + Alt + left-click</strong> an item to instantly search it on the trade market, auto-applying the relevant filters. You can then <strong>toggle individual modifiers on/off</strong> to see how each affects the price — useful for excluding low-tier mods on rares.</p>
 
-                    <h3>Fragment Stash Tab <span class="tag craft">now in PoE2</span></h3>
-                    <p>Finally arrives in PoE2 — and with tab-ception. Inside one tab:</p>
+                    <h3>Fragment Stash Tab</h3>
+                    <p>Several tabs inside one:</p>
                     <ul>
                         <li>Boss key fragments tab.</li>
                         <li>Precursor tablets — six tabs of storage per type.</li>
                         <li>Djinn Baryas + Inscribed Ultimatums — six tabs each.</li>
                     </ul>
 
-                    <h3>Socketables Stash Tab — reorganised <span class="tag craft">0.5</span></h3>
-                    <p>To fit all the new 0.5 runes, the Socketables tab now splits into <strong>five sub-stashes</strong>: <strong>Runes</strong>, <strong>Kalguuran Runes</strong>, <strong>Soul Cores</strong>, <strong>Idols</strong>, and <strong>Ancient Augments</strong> — much more space for the expanded rune pool.</p>
+                    <h3>Socketables Stash Tab</h3>
+                    <p>The Socketables tab has <strong>five sub-stashes</strong>: <strong>Runes</strong>, <strong>Kalguuran Runes</strong>, <strong>Soul Cores</strong>, <strong>Idols</strong>, and <strong>Ancient Augments</strong>.</p>
                 </div>
             </section>
 
@@ -1225,23 +1266,22 @@
                     <span class="ordinal">Reference</span>
                 </div>
                 <div class="storyline-body">
-                    <p>This guide is a community-driven summary compiled from multiple sources. Nothing on this page is original research — everything is synthesised from the live game, the released 0.5.0 patch notes (21 May 2026), the Return of the Ancients reveal stream, and the work of the streamers, content creators, and reference sites listed below. The guide is reconciled against the released patch notes; items the notes do not resolve (e.g. several pinnacle boss names) are flagged inline rather than asserted.</p>
+                    <p>This guide is a community-driven summary compiled from multiple sources. Nothing on this page is original research: it combines the official 1.0 patch notes with the work of the creators and reference sites below. Where guides disagreed with the official notes, the notes won; where they disagreed with each other, the point was left out.</p>
 
                     <h3 class="sub-title">Official sources</h3>
                     <ul>
-                        <li><strong>GGG forum posts</strong> — Fate of the Vaal going-core announcement (17 May 2026), <strong>0.5.0 patch notes (released 21 May 2026)</strong>, launch announcements.</li>
-                        <li><strong>Return of the Ancients content reveal stream</strong> — the primary source for every storyline mechanic, boss, and Atlas-tree node previewed here.</li>
+                        <li><strong><a href="https://www.pathofexile2.com/community/post/683" target="_blank" rel="noopener">Content Update 1.0.0 patch notes</a></strong> (11 December 2026), plus 1.0.0b, 1.0.0c and the hotfixes up to 18 December 2026, read through fan sites.</li>
                     </ul>
 
                     <h3 class="sub-title">Community creators</h3>
-                    <p>The endgame mechanics, the progression order, the Where-to-Start framing, and the farming-priority matrix are synthesised from the wider PoE2 content-creator community — speedrun and full-clear breakdowns, mapping primers, and Fortress / Atlas-tree walkthroughs — then cross-checked against the live game and the reference sites below. Individual creators are not credited per claim; if you'd like a specific resource credited or removed, use the issue link below.</p>
+                    <p>The endgame mechanics, the progression order, the Where-to-Start framing, and the farming-priority matrix are synthesised from the wider PoE2 content-creator community — speedrun and full-clear breakdowns, mapping primers, and Fortress / Atlas-tree walkthroughs — then cross-checked against the reference sites below. Individual creators are not credited per claim; if you'd like a specific resource credited or removed, use the issue link below.</p>
 
                     <h3 class="sub-title">Reference sites</h3>
                     <ul>
                         <li><strong><a href="https://poe2db.tw/us/" target="_blank" rel="noopener">poe2db.tw</a></strong> — datamined database. Source of truth for modifiers, tiers, ilvl gates, and tags.</li>
                         <li><strong><a href="https://maxroll.gg/poe2" target="_blank" rel="noopener">maxroll.gg/poe2</a></strong>, <strong><a href="https://mobalytics.gg/poe-2" target="_blank" rel="noopener">mobalytics.gg/poe-2</a></strong>, <strong><a href="https://games.gg/path-of-exile-2" target="_blank" rel="noopener">games.gg</a></strong>, <strong><a href="https://www.vulkk.com/" target="_blank" rel="noopener">vulkk.com</a></strong> — guide sites cross-referenced for mechanics interpretation.</li>
                         <li><strong><a href="https://poe.ninja/poe2" target="_blank" rel="noopener">poe.ninja/poe2</a></strong> — currency price tracking, build meta reference.</li>
-                        <li><strong><a href="https://game8.co/games/Path-of-Exile-2" target="_blank" rel="noopener">game8.co</a></strong>, <strong><a href="https://conquestcapped.com/" target="_blank" rel="noopener">conquestcapped.com</a></strong> — used as cross-check / tiebreaker.</li>
+                        <li><strong><a href="https://game8.co/games/Path-of-Exile-2" target="_blank" rel="noopener">game8.co</a></strong>, <strong><a href="https://conquestcapped.com/" target="_blank" rel="noopener">conquestcapped.com</a></strong>, <strong><a href="https://pathofexile2guide.com/" target="_blank" rel="noopener">pathofexile2guide.com</a></strong>, <strong><a href="https://waypost.gg/poe-2/endgame" target="_blank" rel="noopener">waypost.gg</a></strong> — 1.0 endgame details and cross-checks.</li>
                     </ul>
 
                     <p style="margin-top: 1rem; padding-top: 0.8rem; border-top: 1px dotted var(--border-subtle); font-style: italic; color: var(--text-muted); font-size: 0.75rem;">
@@ -1253,7 +1293,7 @@
             <div class="footer-nav">
                 <a href="poe2_act6_guide.html">← Act VI</a>
                 <a href="index.html">Index</a>
-                <a href="poe2_act1_guide.html">Acts 1–4 →</a>
+                <a href="poe2_act1_guide.html">Acts I–VI →</a>
             </div>
             <footer class="site-footer">
                 <div class="site-footer-tag">Made for the PoE2 community · AI-assisted, community-verified</div>

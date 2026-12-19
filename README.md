@@ -3,13 +3,13 @@
 A free, interactive Path of Exile 2 guide covering campaign leveling (Acts I–VI), endgame Atlas progression, and a full crafting codex (currencies, omens, essences, breakpoints, the tag system, recombinators, and more).
 
 **Live site:** [domistae.github.io/poe2-leveling](https://domistae.github.io/poe2-leveling/)
-**Target patch:** PoE2 patch 1.0. The guides follow the current patch's core rules, not any one league's mechanic, and are **not tailored to Standard**. League mechanics live on the League page, with past leagues (Forbidden Rites, Runes of Aldur) summarised in an archive at its foot. All six acts follow 1.0, based on the patch notes and other guides; the endgame guide and crafting codex still have to be checked against it.
+**Target patch:** PoE2 patch 1.0. The guides follow the current patch's core rules, not any one league's mechanic, and are **not tailored to Standard**. League mechanics live on the League page, with past leagues (Forbidden Rites, Runes of Aldur) summarised in an archive at its foot. All six acts and the endgame guide follow 1.0, based on the patch notes and other guides; the crafting codex still has to be checked against it.
 
 ## What's covered
 
 **Campaign Leveling** — Acts I–VI. All permanent rewards, skill points, Ascendancy trial unlocks, and optimal pathing to minimise backtracking.
 
-**Endgame Atlas** — Mapping, the new Atlas Passive Tree, the **5 new endgame storylines** (Origins of Divinity / the Fortress, Delirium / Hare and Raven, Breach / Waking the Dreamer, Ritual / Rite of the Nameless, Masters of the Atlas), **2 core revamps** (Abyss, Fate of the Vaal), Expedition's ocean exploration, and Pinnacle bosses (apex: Arbiter of Divinity), organised by compass heading — with a progression roadmap, a "where to start" guide, and Atlas Master locations marked on the Atlas diagram.
+**Endgame Atlas** — First steps in maps, the Fortress route and its 75-point Atlas Passive Tree, Atlas Masters, Citadels and the Arbiter of Divinity, plus every league mechanic up to its pinnacle boss (Delirium, Breach, Ritual, Abyss, Fate of the Vaal, Expedition), organised by compass heading — with a progression roadmap, a "where to start" guide, and Atlas Master locations marked on the Atlas diagram.
 
 **Crafting Codex** — 17 sections covering item anatomy, ilvl & tier breakpoints, currency tiers (Lesser / Greater / Perfect), the currency index, every essence, every omen (both cross-checked against PoE2DB), the tag system, desecration / abyss bones, fracturing orbs, quality & catalysts, sockets / runes / soul cores / talismans, corruption, deterministic crafting tricks, the master workflow, the Patch 0.5 additions (Verisium, Runeforging, Runic Ward, new runes, Genesis Tree, liquid emotions), and tools / caveats.
 
